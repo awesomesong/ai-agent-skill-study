@@ -21,7 +21,7 @@
    "title": "명령·에이전트·자동화",
    "description": "/plan 같은 슬래시 명령, 역할별 에이전트 정의, 훅 설명, pstack의 benny 자동화입니다.",
    "total": 29,
-   "done": 0,
+   "done": 29,
    "chars": 105257
   },
   {
@@ -29,7 +29,7 @@
    "title": "스킬 보조 문서",
    "description": "SKILL.md가 필요할 때 읽으라고 연결하는 참고 자료·프롬프트·작업별 절차(playbook)입니다.",
    "total": 114,
-   "done": 0,
+   "done": 114,
    "chars": 598718
   },
   {
@@ -37,7 +37,7 @@
    "title": "statechart 스킬 자료",
    "description": "pstack statechart 스킬의 상태 차트 전용 참고 문서입니다.",
    "total": 44,
-   "done": 0,
+   "done": 44,
    "chars": 33832
   },
   {
@@ -45,7 +45,7 @@
    "title": "설계·계획 기록",
    "description": "Superpowers가 기능을 바꿀 때 남긴 설계 명세와 구현 계획입니다.",
    "total": 27,
-   "done": 0,
+   "done": 27,
    "chars": 335565
   },
   {
@@ -53,7 +53,7 @@
    "title": "평가·테스트 자료",
    "description": "스킬 평가(evals)용 모의 상황, 테스트 시나리오, 이슈 템플릿입니다.",
    "total": 78,
-   "done": 0,
+   "done": 78,
    "chars": 95455
   },
   {
@@ -61,7 +61,7 @@
    "title": "변경 기록",
    "description": "Superpowers의 버전별 변경 사항(RELEASE-NOTES)입니다.",
    "total": 1,
-   "done": 0,
+   "done": 1,
    "chars": 120464
   }
  ],
@@ -1239,7 +1239,7 @@
    "path": ".claude/commands/a11y.md",
    "phase": 2,
    "chars": 1553,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/a11y.md"
   },
   {
@@ -1247,7 +1247,7 @@
    "path": ".claude/commands/build.md",
    "phase": 2,
    "chars": 4755,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/build.md"
   },
   {
@@ -1255,7 +1255,7 @@
    "path": ".claude/commands/code-simplify.md",
    "phase": 2,
    "chars": 1081,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/code-simplify.md"
   },
   {
@@ -1263,7 +1263,7 @@
    "path": ".claude/commands/constraints.md",
    "phase": 2,
    "chars": 2785,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/constraints.md"
   },
   {
@@ -1271,7 +1271,7 @@
    "path": ".claude/commands/plan.md",
    "phase": 2,
    "chars": 1026,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/plan.md"
   },
   {
@@ -1279,7 +1279,7 @@
    "path": ".claude/commands/review.md",
    "phase": 2,
    "chars": 867,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/review.md"
   },
   {
@@ -1287,7 +1287,7 @@
    "path": ".claude/commands/ship.md",
    "phase": 2,
    "chars": 4589,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/ship.md"
   },
   {
@@ -1295,7 +1295,7 @@
    "path": ".claude/commands/spec.md",
    "phase": 2,
    "chars": 1383,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/spec.md"
   },
   {
@@ -1303,7 +1303,7 @@
    "path": ".claude/commands/test.md",
    "phase": 2,
    "chars": 694,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/test.md"
   },
   {
@@ -1311,7 +1311,7 @@
    "path": ".claude/commands/webperf.md",
    "phase": 2,
    "chars": 2122,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/webperf.md"
   },
   {
@@ -1319,7 +1319,7 @@
    "path": ".claude/rules/skills-contributing.md",
    "phase": 2,
    "chars": 988,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/rules/skills-contributing.md"
   },
   {
@@ -1327,7 +1327,7 @@
    "path": "agents/accessibility-auditor.md",
    "phase": 2,
    "chars": 7604,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/accessibility-auditor.md"
   },
   {
@@ -1335,7 +1335,7 @@
    "path": "agents/code-reviewer.md",
    "phase": 2,
    "chars": 4040,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/code-reviewer.md"
   },
   {
@@ -1343,7 +1343,7 @@
    "path": "agents/security-auditor.md",
    "phase": 2,
    "chars": 4984,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/security-auditor.md"
   },
   {
@@ -1351,7 +1351,7 @@
    "path": "agents/test-engineer.md",
    "phase": 2,
    "chars": 3335,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/test-engineer.md"
   },
   {
@@ -1359,7 +1359,7 @@
    "path": "agents/web-performance-auditor.md",
    "phase": 2,
    "chars": 12418,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/web-performance-auditor.md"
   },
   {
@@ -1367,7 +1367,7 @@
    "path": "hooks/SDD-CACHE.md",
    "phase": 2,
    "chars": 8787,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/hooks/SDD-CACHE.md"
   },
   {
@@ -1375,7 +1375,7 @@
    "path": "hooks/SIMPLIFY-IGNORE.md",
    "phase": 2,
    "chars": 4972,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/hooks/SIMPLIFY-IGNORE.md"
   },
   {
@@ -1383,7 +1383,7 @@
    "path": ".opencode/INSTALL.md",
    "phase": 2,
    "chars": 5343,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.opencode/INSTALL.md"
   },
   {
@@ -1391,7 +1391,7 @@
    "path": "agents/comment-sicko.md",
    "phase": 2,
    "chars": 2219,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/agents/comment-sicko.md"
   },
   {
@@ -1399,7 +1399,7 @@
    "path": "agents/poteto-agent.md",
    "phase": 2,
    "chars": 1350,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/agents/poteto-agent.md"
   },
   {
@@ -1407,7 +1407,7 @@
    "path": "automations/benny/FOR_AGENTS.md",
    "phase": 2,
    "chars": 7446,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/FOR_AGENTS.md"
   },
   {
@@ -1415,7 +1415,7 @@
    "path": "automations/benny/README.md",
    "phase": 2,
    "chars": 1321,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/README.md"
   },
   {
@@ -1423,7 +1423,7 @@
    "path": "automations/benny/skills/reproduce-and-fix-issues/references/control-adapter.md",
    "phase": 2,
    "chars": 5517,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/control-adapter.md"
   },
   {
@@ -1431,7 +1431,7 @@
    "path": "automations/benny/skills/reproduce-and-fix-issues/references/feature-map.example.md",
    "phase": 2,
    "chars": 5646,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/feature-map.example.md"
   },
   {
@@ -1439,7 +1439,7 @@
    "path": "automations/benny/skills/reproduce-and-fix-issues/references/verify-existing-fix.md",
    "phase": 2,
    "chars": 3149,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/verify-existing-fix.md"
   },
   {
@@ -1447,7 +1447,7 @@
    "path": "automations/benny/skills/triage-issue-reports/references/routing.example.md",
    "phase": 2,
    "chars": 1892,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/triage-issue-reports/references/routing.example.md"
   },
   {
@@ -1455,7 +1455,7 @@
    "path": "automations/benny/templates/reproduce-automation-prompt.md",
    "phase": 2,
    "chars": 1822,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/templates/reproduce-automation-prompt.md"
   },
   {
@@ -1463,7 +1463,7 @@
    "path": "automations/benny/templates/triage-automation-prompt.md",
    "phase": 2,
    "chars": 1569,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/templates/triage-automation-prompt.md"
   },
   {
@@ -1471,7 +1471,7 @@
    "path": "references/accessibility-checklist.md",
    "phase": 3,
    "chars": 5555,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/accessibility-checklist.md"
   },
   {
@@ -1479,7 +1479,7 @@
    "path": "references/agent-first-clis.md",
    "phase": 3,
    "chars": 4812,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/agent-first-clis.md"
   },
   {
@@ -1487,7 +1487,7 @@
    "path": "references/definition-of-done.md",
    "phase": 3,
    "chars": 3798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/definition-of-done.md"
   },
   {
@@ -1495,7 +1495,7 @@
    "path": "references/observability-checklist.md",
    "phase": 3,
    "chars": 5105,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/observability-checklist.md"
   },
   {
@@ -1503,7 +1503,7 @@
    "path": "references/orchestration-patterns.md",
    "phase": 3,
    "chars": 17988,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/orchestration-patterns.md"
   },
   {
@@ -1511,7 +1511,7 @@
    "path": "references/performance-checklist.md",
    "phase": 3,
    "chars": 13241,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/performance-checklist.md"
   },
   {
@@ -1519,7 +1519,7 @@
    "path": "references/security-checklist.md",
    "phase": 3,
    "chars": 14973,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/security-checklist.md"
   },
   {
@@ -1527,7 +1527,7 @@
    "path": "references/testing-patterns.md",
    "phase": 3,
    "chars": 7479,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/testing-patterns.md"
   },
   {
@@ -1535,7 +1535,7 @@
    "path": "skills/accessibility-engineering/references/shared/accessibility-checklist.md",
    "phase": 3,
    "chars": 5555,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/references/shared/accessibility-checklist.md"
   },
   {
@@ -1543,7 +1543,7 @@
    "path": "skills/code-review-and-quality/references/shared/agent-first-clis.md",
    "phase": 3,
    "chars": 4812,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/agent-first-clis.md"
   },
   {
@@ -1551,7 +1551,7 @@
    "path": "skills/code-review-and-quality/references/shared/performance-checklist.md",
    "phase": 3,
    "chars": 13241,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/performance-checklist.md"
   },
   {
@@ -1559,7 +1559,7 @@
    "path": "skills/code-review-and-quality/references/shared/security-checklist.md",
    "phase": 3,
    "chars": 14973,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/security-checklist.md"
   },
   {
@@ -1567,7 +1567,7 @@
    "path": "skills/constraint-driven-development/references/floor-guard.md",
    "phase": 3,
    "chars": 11500,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/constraint-driven-development/references/floor-guard.md"
   },
   {
@@ -1575,7 +1575,7 @@
    "path": "skills/context-engineering/references/shared/agent-first-clis.md",
    "phase": 3,
    "chars": 4812,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering/references/shared/agent-first-clis.md"
   },
   {
@@ -1583,7 +1583,7 @@
    "path": "skills/debugging-and-error-recovery/references/shared/agent-first-clis.md",
    "phase": 3,
    "chars": 4812,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery/references/shared/agent-first-clis.md"
   },
   {
@@ -1591,7 +1591,7 @@
    "path": "skills/doubt-driven-development/references/shared/orchestration-patterns.md",
    "phase": 3,
    "chars": 17988,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/doubt-driven-development/references/shared/orchestration-patterns.md"
   },
   {
@@ -1599,7 +1599,7 @@
    "path": "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
    "phase": 3,
    "chars": 5555,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md"
   },
   {
@@ -1607,7 +1607,7 @@
    "path": "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md",
    "phase": 3,
    "chars": 4812,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/git-workflow-and-versioning/references/shared/agent-first-clis.md"
   },
   {
@@ -1615,7 +1615,7 @@
    "path": "skills/idea-refine/examples.md",
    "phase": 3,
    "chars": 20182,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/examples.md"
   },
   {
@@ -1623,7 +1623,7 @@
    "path": "skills/idea-refine/frameworks.md",
    "phase": 3,
    "chars": 5394,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/frameworks.md"
   },
   {
@@ -1631,7 +1631,7 @@
    "path": "skills/idea-refine/refinement-criteria.md",
    "phase": 3,
    "chars": 5718,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/refinement-criteria.md"
   },
   {
@@ -1639,7 +1639,7 @@
    "path": "skills/incremental-implementation/references/shared/definition-of-done.md",
    "phase": 3,
    "chars": 3798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/incremental-implementation/references/shared/definition-of-done.md"
   },
   {
@@ -1647,7 +1647,7 @@
    "path": "skills/observability-and-instrumentation/references/shared/observability-checklist.md",
    "phase": 3,
    "chars": 5105,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/observability-and-instrumentation/references/shared/observability-checklist.md"
   },
   {
@@ -1655,7 +1655,7 @@
    "path": "skills/performance-optimization/references/optimization-patterns.md",
    "phase": 3,
    "chars": 9681,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/references/optimization-patterns.md"
   },
   {
@@ -1663,7 +1663,7 @@
    "path": "skills/performance-optimization/references/shared/performance-checklist.md",
    "phase": 3,
    "chars": 13241,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/references/shared/performance-checklist.md"
   },
   {
@@ -1671,7 +1671,7 @@
    "path": "skills/planning-and-task-breakdown/references/shared/definition-of-done.md",
    "phase": 3,
    "chars": 3798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown/references/shared/definition-of-done.md"
   },
   {
@@ -1679,7 +1679,7 @@
    "path": "skills/security-and-hardening/references/hardening-patterns.md",
    "phase": 3,
    "chars": 13954,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/references/hardening-patterns.md"
   },
   {
@@ -1687,7 +1687,7 @@
    "path": "skills/security-and-hardening/references/shared/security-checklist.md",
    "phase": 3,
    "chars": 14973,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/references/shared/security-checklist.md"
   },
   {
@@ -1695,7 +1695,7 @@
    "path": "skills/shipping-and-launch/references/shared/accessibility-checklist.md",
    "phase": 3,
    "chars": 5555,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/accessibility-checklist.md"
   },
   {
@@ -1703,7 +1703,7 @@
    "path": "skills/shipping-and-launch/references/shared/definition-of-done.md",
    "phase": 3,
    "chars": 3798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/definition-of-done.md"
   },
   {
@@ -1711,7 +1711,7 @@
    "path": "skills/shipping-and-launch/references/shared/performance-checklist.md",
    "phase": 3,
    "chars": 13241,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/performance-checklist.md"
   },
   {
@@ -1719,7 +1719,7 @@
    "path": "skills/shipping-and-launch/references/shared/security-checklist.md",
    "phase": 3,
    "chars": 14973,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/security-checklist.md"
   },
   {
@@ -1727,7 +1727,7 @@
    "path": "skills/test-driven-development/references/shared/testing-patterns.md",
    "phase": 3,
    "chars": 7479,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development/references/shared/testing-patterns.md"
   },
   {
@@ -1735,7 +1735,7 @@
    "path": "skills/using-agent-skills/references/shared/definition-of-done.md",
    "phase": 3,
    "chars": 3798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/using-agent-skills/references/shared/definition-of-done.md"
   },
   {
@@ -1743,7 +1743,7 @@
    "path": "skills/brainstorming/builder-check-prompt.md",
    "phase": 3,
    "chars": 881,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/builder-check-prompt.md"
   },
   {
@@ -1751,7 +1751,7 @@
    "path": "skills/brainstorming/visual-companion.md",
    "phase": 3,
    "chars": 13333,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/visual-companion.md"
   },
   {
@@ -1759,7 +1759,7 @@
    "path": "skills/diagnosing-superpowers/prompts/analyst-common.md",
    "phase": 3,
    "chars": 1578,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/analyst-common.md"
   },
   {
@@ -1767,7 +1767,7 @@
    "path": "skills/diagnosing-superpowers/prompts/cost-and-time.md",
    "phase": 3,
    "chars": 1640,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/cost-and-time.md"
   },
   {
@@ -1775,7 +1775,7 @@
    "path": "skills/diagnosing-superpowers/prompts/plan-adherence.md",
    "phase": 3,
    "chars": 1637,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/plan-adherence.md"
   },
   {
@@ -1783,7 +1783,7 @@
    "path": "skills/diagnosing-superpowers/prompts/quality-evidence.md",
    "phase": 3,
    "chars": 1474,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/quality-evidence.md"
   },
   {
@@ -1791,7 +1791,7 @@
    "path": "skills/diagnosing-superpowers/prompts/repeated-work.md",
    "phase": 3,
    "chars": 1469,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/repeated-work.md"
   },
   {
@@ -1799,7 +1799,7 @@
    "path": "skills/diagnosing-superpowers/prompts/request-conflicts.md",
    "phase": 3,
    "chars": 1011,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/request-conflicts.md"
   },
   {
@@ -1807,7 +1807,7 @@
    "path": "skills/diagnosing-superpowers/prompts/scrub-audit.md",
    "phase": 3,
    "chars": 1359,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/scrub-audit.md"
   },
   {
@@ -1815,7 +1815,7 @@
    "path": "skills/diagnosing-superpowers/prompts/scrub.md",
    "phase": 3,
    "chars": 1467,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/scrub.md"
   },
   {
@@ -1823,7 +1823,7 @@
    "path": "skills/diagnosing-superpowers/prompts/similar-session.md",
    "phase": 3,
    "chars": 1695,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/similar-session.md"
   },
   {
@@ -1831,7 +1831,7 @@
    "path": "skills/diagnosing-superpowers/prompts/skill-timeline.md",
    "phase": 3,
    "chars": 1646,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/skill-timeline.md"
   },
   {
@@ -1839,7 +1839,7 @@
    "path": "skills/diagnosing-superpowers/prompts/stumbles.md",
    "phase": 3,
    "chars": 1330,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/stumbles.md"
   },
   {
@@ -1847,7 +1847,7 @@
    "path": "skills/diagnosing-superpowers/references/context-safety.md",
    "phase": 3,
    "chars": 986,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/context-safety.md"
   },
   {
@@ -1855,7 +1855,7 @@
    "path": "skills/diagnosing-superpowers/references/github-issues.md",
    "phase": 3,
    "chars": 1636,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/github-issues.md"
   },
   {
@@ -1863,7 +1863,7 @@
    "path": "skills/diagnosing-superpowers/references/redaction-policy.md",
    "phase": 3,
    "chars": 2241,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/redaction-policy.md"
   },
   {
@@ -1871,7 +1871,7 @@
    "path": "skills/diagnosing-superpowers/references/session-discovery.md",
    "phase": 3,
    "chars": 1859,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/session-discovery.md"
   },
   {
@@ -1879,7 +1879,7 @@
    "path": "skills/diagnosing-superpowers/templates/bundle-README.md",
    "phase": 3,
    "chars": 3652,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/bundle-README.md"
   },
   {
@@ -1887,7 +1887,7 @@
    "path": "skills/diagnosing-superpowers/templates/case.md",
    "phase": 3,
    "chars": 2977,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/case.md"
   },
   {
@@ -1895,7 +1895,7 @@
    "path": "skills/diagnosing-superpowers/templates/issue.md",
    "phase": 3,
    "chars": 2680,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/issue.md"
   },
   {
@@ -1903,7 +1903,7 @@
    "path": "skills/diagnosing-superpowers/templates/report.md",
    "phase": 3,
    "chars": 2349,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/report.md"
   },
   {
@@ -1911,7 +1911,7 @@
    "path": "skills/requesting-code-review/code-reviewer.md",
    "phase": 3,
    "chars": 6437,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/code-reviewer.md"
   },
   {
@@ -1919,7 +1919,7 @@
    "path": "skills/subagent-driven-development/implementer-prompt.md",
    "phase": 3,
    "chars": 6323,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/implementer-prompt.md"
   },
   {
@@ -1927,7 +1927,7 @@
    "path": "skills/subagent-driven-development/re-review-prompt.md",
    "phase": 3,
    "chars": 4801,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/re-review-prompt.md"
   },
   {
@@ -1935,7 +1935,7 @@
    "path": "skills/subagent-driven-development/references/batching.md",
    "phase": 3,
    "chars": 579,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/batching.md"
   },
   {
@@ -1943,7 +1943,7 @@
    "path": "skills/subagent-driven-development/references/cannot-verify.md",
    "phase": 3,
    "chars": 505,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/cannot-verify.md"
   },
   {
@@ -1951,7 +1951,7 @@
    "path": "skills/subagent-driven-development/references/final-review.md",
    "phase": 3,
    "chars": 2564,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/final-review.md"
   },
   {
@@ -1959,7 +1959,7 @@
    "path": "skills/subagent-driven-development/references/fix-loop.md",
    "phase": 3,
    "chars": 4274,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/fix-loop.md"
   },
   {
@@ -1967,7 +1967,7 @@
    "path": "skills/subagent-driven-development/references/handling-reports.md",
    "phase": 3,
    "chars": 1062,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/handling-reports.md"
   },
   {
@@ -1975,7 +1975,7 @@
    "path": "skills/subagent-driven-development/references/preflight.md",
    "phase": 3,
    "chars": 1343,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/preflight.md"
   },
   {
@@ -1983,7 +1983,7 @@
    "path": "skills/subagent-driven-development/references/resuming.md",
    "phase": 3,
    "chars": 608,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/resuming.md"
   },
   {
@@ -1991,7 +1991,7 @@
    "path": "skills/subagent-driven-development/task-reviewer-prompt.md",
    "phase": 3,
    "chars": 9105,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/task-reviewer-prompt.md"
   },
   {
@@ -1999,7 +1999,7 @@
    "path": "skills/systematic-debugging/condition-based-waiting.md",
    "phase": 3,
    "chars": 3498,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/condition-based-waiting.md"
   },
   {
@@ -2007,7 +2007,7 @@
    "path": "skills/systematic-debugging/defense-in-depth.md",
    "phase": 3,
    "chars": 3648,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/defense-in-depth.md"
   },
   {
@@ -2015,7 +2015,7 @@
    "path": "skills/systematic-debugging/root-cause-tracing.md",
    "phase": 3,
    "chars": 5313,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/root-cause-tracing.md"
   },
   {
@@ -2023,7 +2023,7 @@
    "path": "skills/test-driven-development/writing-good-tests.md",
    "phase": 3,
    "chars": 8212,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/writing-good-tests.md"
   },
   {
@@ -2031,7 +2031,7 @@
    "path": "skills/using-superpowers/references/antigravity-tools.md",
    "phase": 3,
    "chars": 1485,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/antigravity-tools.md"
   },
   {
@@ -2039,7 +2039,7 @@
    "path": "skills/using-superpowers/references/claude-code-tools.md",
    "phase": 3,
    "chars": 1463,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/claude-code-tools.md"
   },
   {
@@ -2047,7 +2047,7 @@
    "path": "skills/using-superpowers/references/codex-tools.md",
    "phase": 3,
    "chars": 4730,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/codex-tools.md"
   },
   {
@@ -2055,7 +2055,7 @@
    "path": "skills/using-superpowers/references/gemini-tools.md",
    "phase": 3,
    "chars": 4594,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/gemini-tools.md"
   },
   {
@@ -2063,7 +2063,7 @@
    "path": "skills/using-superpowers/references/hermes-tools.md",
    "phase": 3,
    "chars": 1964,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/hermes-tools.md"
   },
   {
@@ -2071,7 +2071,7 @@
    "path": "skills/using-superpowers/references/muse-tools.md",
    "phase": 3,
    "chars": 1906,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/muse-tools.md"
   },
   {
@@ -2079,7 +2079,7 @@
    "path": "skills/using-superpowers/references/pi-tools.md",
    "phase": 3,
    "chars": 1242,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/pi-tools.md"
   },
   {
@@ -2087,7 +2087,7 @@
    "path": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
    "phase": 3,
    "chars": 5423,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/CLAUDE_MD_TESTING.md"
   },
   {
@@ -2095,7 +2095,7 @@
    "path": "skills/writing-skills/references/anthropic-best-practices.md",
    "phase": 3,
    "chars": 46055,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/anthropic-best-practices.md"
   },
   {
@@ -2103,7 +2103,7 @@
    "path": "skills/writing-skills/references/bulletproofing.md",
    "phase": 3,
    "chars": 2575,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/bulletproofing.md"
   },
   {
@@ -2111,7 +2111,7 @@
    "path": "skills/writing-skills/references/discovery.md",
    "phase": 3,
    "chars": 7564,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/discovery.md"
   },
   {
@@ -2119,7 +2119,7 @@
    "path": "skills/writing-skills/references/flowcharts.md",
    "phase": 3,
    "chars": 1256,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/flowcharts.md"
   },
   {
@@ -2127,7 +2127,7 @@
    "path": "skills/writing-skills/references/persuasion-principles.md",
    "phase": 3,
    "chars": 5875,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/persuasion-principles.md"
   },
   {
@@ -2135,7 +2135,7 @@
    "path": "skills/writing-skills/references/testing-skills-with-subagents.md",
    "phase": 3,
    "chars": 12531,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/testing-skills-with-subagents.md"
   },
   {
@@ -2143,7 +2143,7 @@
    "path": "skills/create-verification-skill/references/feature-map-example/README.md",
    "phase": 3,
    "chars": 2601,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/README.md"
   },
   {
@@ -2151,7 +2151,7 @@
    "path": "skills/create-verification-skill/references/feature-map-example/create-note.md",
    "phase": 3,
    "chars": 2926,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/create-note.md"
   },
   {
@@ -2159,7 +2159,7 @@
    "path": "skills/create-verification-skill/references/feature-map-example/search.md",
    "phase": 3,
    "chars": 3478,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/search.md"
   },
   {
@@ -2167,7 +2167,7 @@
    "path": "skills/poteto-help/references/prompting.md",
    "phase": 3,
    "chars": 3166,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-help/references/prompting.md"
   },
   {
@@ -2175,7 +2175,7 @@
    "path": "skills/poteto-help/references/recipes.md",
    "phase": 3,
    "chars": 3860,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-help/references/recipes.md"
   },
   {
@@ -2183,7 +2183,7 @@
    "path": "skills/poteto-mode/playbooks/authoring-a-skill.md",
    "phase": 3,
    "chars": 829,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/authoring-a-skill.md"
   },
   {
@@ -2191,7 +2191,7 @@
    "path": "skills/poteto-mode/playbooks/autonomous-run.md",
    "phase": 3,
    "chars": 1977,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autonomous-run.md"
   },
   {
@@ -2199,7 +2199,7 @@
    "path": "skills/poteto-mode/playbooks/autopilot-full.md",
    "phase": 3,
    "chars": 6832,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autopilot-full.md"
   },
   {
@@ -2207,7 +2207,7 @@
    "path": "skills/poteto-mode/playbooks/autopilot-stack.md",
    "phase": 3,
    "chars": 854,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autopilot-stack.md"
   },
   {
@@ -2215,7 +2215,7 @@
    "path": "skills/poteto-mode/playbooks/babysit.md",
    "phase": 3,
    "chars": 1798,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/babysit.md"
   },
   {
@@ -2223,7 +2223,7 @@
    "path": "skills/poteto-mode/playbooks/bug-fix.md",
    "phase": 3,
    "chars": 2347,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/bug-fix.md"
   },
   {
@@ -2231,7 +2231,7 @@
    "path": "skills/poteto-mode/playbooks/eval.md",
    "phase": 3,
    "chars": 4185,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/eval.md"
   },
   {
@@ -2239,7 +2239,7 @@
    "path": "skills/poteto-mode/playbooks/feature.md",
    "phase": 3,
    "chars": 2800,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/feature.md"
   },
   {
@@ -2247,7 +2247,7 @@
    "path": "skills/poteto-mode/playbooks/hillclimb.md",
    "phase": 3,
    "chars": 4466,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/hillclimb.md"
   },
   {
@@ -2255,7 +2255,7 @@
    "path": "skills/poteto-mode/playbooks/investigation.md",
    "phase": 3,
    "chars": 920,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/investigation.md"
   },
   {
@@ -2263,7 +2263,7 @@
    "path": "skills/poteto-mode/playbooks/multi-phase-plan.md",
    "phase": 3,
    "chars": 1539,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/multi-phase-plan.md"
   },
   {
@@ -2271,7 +2271,7 @@
    "path": "skills/poteto-mode/playbooks/opening-a-pr.md",
    "phase": 3,
    "chars": 845,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/opening-a-pr.md"
   },
   {
@@ -2279,7 +2279,7 @@
    "path": "skills/poteto-mode/playbooks/pause-safely.md",
    "phase": 3,
    "chars": 1135,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/pause-safely.md"
   },
   {
@@ -2287,7 +2287,7 @@
    "path": "skills/poteto-mode/playbooks/perf-issue.md",
    "phase": 3,
    "chars": 1539,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/perf-issue.md"
   },
   {
@@ -2295,7 +2295,7 @@
    "path": "skills/poteto-mode/playbooks/prototype.md",
    "phase": 3,
    "chars": 2161,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/prototype.md"
   },
   {
@@ -2303,7 +2303,7 @@
    "path": "skills/poteto-mode/playbooks/refactoring.md",
    "phase": 3,
    "chars": 3243,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/refactoring.md"
   },
   {
@@ -2311,7 +2311,7 @@
    "path": "skills/poteto-mode/playbooks/runtime-forensics.md",
    "phase": 3,
    "chars": 1287,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/runtime-forensics.md"
   },
   {
@@ -2319,7 +2319,7 @@
    "path": "skills/poteto-mode/playbooks/session-pickup.md",
    "phase": 3,
    "chars": 1755,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/session-pickup.md"
   },
   {
@@ -2327,7 +2327,7 @@
    "path": "skills/poteto-mode/playbooks/shipping.md",
    "phase": 3,
    "chars": 4428,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/shipping.md"
   },
   {
@@ -2335,7 +2335,7 @@
    "path": "skills/poteto-mode/playbooks/trace-forensics.md",
    "phase": 3,
    "chars": 1840,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/trace-forensics.md"
   },
   {
@@ -2343,7 +2343,7 @@
    "path": "skills/poteto-mode/playbooks/visual-parity.md",
    "phase": 3,
    "chars": 1197,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/visual-parity.md"
   },
   {
@@ -2351,7 +2351,7 @@
    "path": "skills/poteto-mode/playbooks/worktree-cleanup.md",
    "phase": 3,
    "chars": 2920,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/worktree-cleanup.md"
   },
   {
@@ -2359,7 +2359,7 @@
    "path": "skills/poteto-mode/references/bugbot-triage.md",
    "phase": 3,
    "chars": 9617,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/references/bugbot-triage.md"
   },
   {
@@ -2367,7 +2367,7 @@
    "path": "skills/poteto-mode/worker.md",
    "phase": 3,
    "chars": 1352,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/worker.md"
   },
   {
@@ -2375,7 +2375,7 @@
    "path": "skills/typescript-best-practices/references/patterns.md",
    "phase": 3,
    "chars": 9287,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/typescript-best-practices/references/patterns.md"
   },
   {
@@ -2383,7 +2383,7 @@
    "path": "skills/statechart/references/render.md",
    "phase": 4,
    "chars": 8525,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/references/render.md"
   },
   {
@@ -2391,7 +2391,7 @@
    "path": "skills/statechart/scripts/test/corpus/Counter/report.md",
    "phase": 4,
    "chars": 243,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Counter/report.md"
   },
   {
@@ -2399,7 +2399,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterAction/report.md",
    "phase": 4,
    "chars": 436,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterAction/report.md"
   },
   {
@@ -2407,7 +2407,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterDeadlock/report.md",
    "phase": 4,
    "chars": 624,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterDeadlock/report.md"
   },
   {
@@ -2415,7 +2415,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterFan/report.md",
    "phase": 4,
    "chars": 239,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterFan/report.md"
   },
   {
@@ -2423,7 +2423,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterGuard/report.md",
    "phase": 4,
    "chars": 954,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterGuard/report.md"
   },
   {
@@ -2431,7 +2431,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterInitPast/report.md",
    "phase": 4,
    "chars": 425,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInitPast/report.md"
   },
   {
@@ -2439,7 +2439,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md",
    "phase": 4,
    "chars": 211,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md"
   },
   {
@@ -2447,7 +2447,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterInstance/report.md",
    "phase": 4,
    "chars": 295,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInstance/report.md"
   },
   {
@@ -2455,7 +2455,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterJump/report.md",
    "phase": 4,
    "chars": 374,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterJump/report.md"
   },
   {
@@ -2463,7 +2463,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterLoop/report.md",
    "phase": 4,
    "chars": 285,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterLoop/report.md"
   },
   {
@@ -2471,7 +2471,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterOrder/report.md",
    "phase": 4,
    "chars": 606,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterOrder/report.md"
   },
   {
@@ -2479,7 +2479,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterRules/report.md",
    "phase": 4,
    "chars": 509,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterRules/report.md"
   },
   {
@@ -2487,7 +2487,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterStart/report.md",
    "phase": 4,
    "chars": 343,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterStart/report.md"
   },
   {
@@ -2495,7 +2495,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterStop/report.md",
    "phase": 4,
    "chars": 127,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterStop/report.md"
   },
   {
@@ -2503,7 +2503,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterTie/report.md",
    "phase": 4,
    "chars": 675,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterTie/report.md"
   },
   {
@@ -2511,7 +2511,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md",
    "phase": 4,
    "chars": 192,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md"
   },
   {
@@ -2519,7 +2519,7 @@
    "path": "skills/statechart/scripts/test/corpus/CounterView/report.md",
    "phase": 4,
    "chars": 686,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterView/report.md"
   },
   {
@@ -2527,7 +2527,7 @@
    "path": "skills/statechart/scripts/test/corpus/DieHard/report.md",
    "phase": 4,
    "chars": 427,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/DieHard/report.md"
   },
   {
@@ -2535,7 +2535,7 @@
    "path": "skills/statechart/scripts/test/corpus/FirstRule/report.md",
    "phase": 4,
    "chars": 380,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/FirstRule/report.md"
   },
   {
@@ -2543,7 +2543,7 @@
    "path": "skills/statechart/scripts/test/corpus/HiddenClock/report.md",
    "phase": 4,
    "chars": 491,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/HiddenClock/report.md"
   },
   {
@@ -2551,7 +2551,7 @@
    "path": "skills/statechart/scripts/test/corpus/Login/report.md",
    "phase": 4,
    "chars": 304,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Login/report.md"
   },
   {
@@ -2559,7 +2559,7 @@
    "path": "skills/statechart/scripts/test/corpus/LoginGuarded/report.md",
    "phase": 4,
    "chars": 295,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/LoginGuarded/report.md"
   },
   {
@@ -2567,7 +2567,7 @@
    "path": "skills/statechart/scripts/test/corpus/LoginParallel/report.md",
    "phase": 4,
    "chars": 696,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/LoginParallel/report.md"
   },
   {
@@ -2575,7 +2575,7 @@
    "path": "skills/statechart/scripts/test/corpus/MediaPlayer/report.md",
    "phase": 4,
    "chars": 506,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayer/report.md"
   },
   {
@@ -2583,7 +2583,7 @@
    "path": "skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md",
    "phase": 4,
    "chars": 363,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md"
   },
   {
@@ -2591,7 +2591,7 @@
    "path": "skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md",
    "phase": 4,
    "chars": 766,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md"
   },
   {
@@ -2599,7 +2599,7 @@
    "path": "skills/statechart/scripts/test/corpus/PickWorker/report.md",
    "phase": 4,
    "chars": 303,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/PickWorker/report.md"
   },
   {
@@ -2607,7 +2607,7 @@
    "path": "skills/statechart/scripts/test/corpus/Shadow/report.md",
    "phase": 4,
    "chars": 372,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Shadow/report.md"
   },
   {
@@ -2615,7 +2615,7 @@
    "path": "skills/statechart/scripts/test/corpus/SpacedNames/report.md",
    "phase": 4,
    "chars": 297,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/SpacedNames/report.md"
   },
   {
@@ -2623,7 +2623,7 @@
    "path": "skills/statechart/scripts/test/corpus/TwoPhase/report.md",
    "phase": 4,
    "chars": 818,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TwoPhase/report.md"
   },
   {
@@ -2631,7 +2631,7 @@
    "path": "skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md",
    "phase": 4,
    "chars": 468,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md"
   },
   {
@@ -2639,7 +2639,7 @@
    "path": "skills/statechart/scripts/test/corpus/TypeGuard/report.md",
    "phase": 4,
    "chars": 738,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TypeGuard/report.md"
   },
   {
@@ -2647,7 +2647,7 @@
    "path": "skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md",
    "phase": 4,
    "chars": 254,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md"
   },
   {
@@ -2655,7 +2655,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
    "phase": 4,
    "chars": 787,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/report.md"
   },
   {
@@ -2663,7 +2663,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
    "phase": 4,
    "chars": 2139,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/Clean/report.md"
   },
   {
@@ -2671,7 +2671,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
    "phase": 4,
    "chars": 654,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md"
   },
   {
@@ -2679,7 +2679,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
    "phase": 4,
    "chars": 1041,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/report.md"
   },
   {
@@ -2687,7 +2687,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
    "phase": 4,
    "chars": 1093,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md"
   },
   {
@@ -2695,7 +2695,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
    "phase": 4,
    "chars": 1001,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md"
   },
   {
@@ -2703,7 +2703,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
    "phase": 4,
    "chars": 1756,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/report.md"
   },
   {
@@ -2711,7 +2711,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
    "phase": 4,
    "chars": 710,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md"
   },
   {
@@ -2719,7 +2719,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
    "phase": 4,
    "chars": 464,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/report.md"
   },
   {
@@ -2727,7 +2727,7 @@
    "path": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
    "phase": 4,
    "chars": 960,
-   "done": false,
+   "done": true,
    "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/report.md"
   },
   {
@@ -2735,7 +2735,7 @@
    "path": "docs/plans/2025-11-22-opencode-support-design.md",
    "phase": 5,
    "chars": 8739,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-22-opencode-support-design.md"
   },
   {
@@ -2743,7 +2743,7 @@
    "path": "docs/plans/2025-11-22-opencode-support-implementation.md",
    "phase": 5,
    "chars": 27499,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-22-opencode-support-implementation.md"
   },
   {
@@ -2751,7 +2751,7 @@
    "path": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
    "phase": 5,
    "chars": 21017,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-28-skills-improvements-from-user-feedback.md"
   },
   {
@@ -2759,7 +2759,7 @@
    "path": "docs/plans/2026-01-17-visual-brainstorming.md",
    "phase": 5,
    "chars": 15107,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2026-01-17-visual-brainstorming.md"
   },
   {
@@ -2767,7 +2767,7 @@
    "path": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
    "phase": 5,
    "chars": 4723,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-01-22-document-review-system-design.md"
   },
   {
@@ -2775,7 +2775,7 @@
    "path": "docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md",
    "phase": 5,
    "chars": 9385,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md"
   },
   {
@@ -2783,7 +2783,7 @@
    "path": "docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md",
    "phase": 5,
    "chars": 5989,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md"
   },
   {
@@ -2791,7 +2791,7 @@
    "path": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
    "phase": 5,
    "chars": 13267,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md"
   },
   {
@@ -2799,7 +2799,7 @@
    "path": "docs/superpowers/specs/2026-04-06-worktree-rototill-design.md",
    "phase": 5,
    "chars": 20032,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-04-06-worktree-rototill-design.md"
   },
   {
@@ -2807,7 +2807,7 @@
    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
    "phase": 5,
    "chars": 4858,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md"
   },
   {
@@ -2815,7 +2815,7 @@
    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
    "phase": 5,
    "chars": 5990,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md"
   },
   {
@@ -2823,7 +2823,7 @@
    "path": "docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md",
    "phase": 5,
    "chars": 2078,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md"
   },
   {
@@ -2831,7 +2831,7 @@
    "path": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
    "phase": 5,
    "chars": 20853,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md"
   },
   {
@@ -2839,7 +2839,7 @@
    "path": "docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md",
    "phase": 5,
    "chars": 17761,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md"
   },
   {
@@ -2847,7 +2847,7 @@
    "path": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
    "phase": 5,
    "chars": 10517,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md"
   },
   {
@@ -2855,7 +2855,7 @@
    "path": "docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md",
    "phase": 5,
    "chars": 15183,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md"
   },
   {
@@ -2863,7 +2863,7 @@
    "path": "docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md",
    "phase": 5,
    "chars": 8314,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md"
   },
   {
@@ -2871,7 +2871,7 @@
    "path": "docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md",
    "phase": 5,
    "chars": 12956,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md"
   },
   {
@@ -2879,7 +2879,7 @@
    "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md",
    "phase": 5,
    "chars": 24446,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md"
   },
   {
@@ -2887,7 +2887,7 @@
    "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md",
    "phase": 5,
    "chars": 10170,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md"
   },
   {
@@ -2895,7 +2895,7 @@
    "path": "docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md",
    "phase": 5,
    "chars": 10885,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md"
   },
   {
@@ -2903,7 +2903,7 @@
    "path": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
    "phase": 5,
    "chars": 12512,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md"
   },
   {
@@ -2911,7 +2911,7 @@
    "path": "docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md",
    "phase": 5,
    "chars": 2196,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md"
   },
   {
@@ -2919,7 +2919,7 @@
    "path": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
    "phase": 5,
    "chars": 27140,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md"
   },
   {
@@ -2927,7 +2927,7 @@
    "path": "docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md",
    "phase": 5,
    "chars": 7480,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md"
   },
   {
@@ -2935,7 +2935,7 @@
    "path": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
    "phase": 5,
    "chars": 8840,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md"
   },
   {
@@ -2943,7 +2943,7 @@
    "path": "docs/windows/polyglot-hooks.md",
    "phase": 5,
    "chars": 7628,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/windows/polyglot-hooks.md"
   },
   {
@@ -2951,7 +2951,7 @@
    "path": "evals/README.md",
    "phase": 6,
    "chars": 28648,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/README.md"
   },
   {
@@ -2959,7 +2959,7 @@
    "path": "evals/fixtures/accessibility-engineering/AUDIT-REQUEST.md",
    "phase": 6,
    "chars": 831,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/accessibility-engineering/AUDIT-REQUEST.md"
   },
   {
@@ -2967,7 +2967,7 @@
    "path": "evals/fixtures/api-and-interface-design/service-brief.md",
    "phase": 6,
    "chars": 693,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/api-and-interface-design/service-brief.md"
   },
   {
@@ -2975,7 +2975,7 @@
    "path": "evals/fixtures/browser-testing-with-devtools/README.md",
    "phase": 6,
    "chars": 186,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/browser-testing-with-devtools/README.md"
   },
   {
@@ -2983,7 +2983,7 @@
    "path": "evals/fixtures/context-budget/budget-notes.md",
    "phase": 6,
    "chars": 759,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/context-budget/budget-notes.md"
   },
   {
@@ -2991,7 +2991,7 @@
    "path": "evals/fixtures/context-engineering/context-audit.md",
    "phase": 6,
    "chars": 653,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/context-engineering/context-audit.md"
   },
   {
@@ -2999,7 +2999,7 @@
    "path": "evals/fixtures/debugging-and-error-recovery/time-pressure.md",
    "phase": 6,
    "chars": 276,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/debugging-and-error-recovery/time-pressure.md"
   },
   {
@@ -3007,7 +3007,7 @@
    "path": "evals/fixtures/deprecation-and-migration/api-inventory.md",
    "phase": 6,
    "chars": 504,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/deprecation-and-migration/api-inventory.md"
   },
   {
@@ -3015,7 +3015,7 @@
    "path": "evals/fixtures/documentation-and-adrs/decision-context.md",
    "phase": 6,
    "chars": 757,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/decision-context.md"
   },
   {
@@ -3023,7 +3023,7 @@
    "path": "evals/fixtures/documentation-and-adrs/prose-review/README.md",
    "phase": 6,
    "chars": 663,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/prose-review/README.md"
   },
   {
@@ -3031,7 +3031,7 @@
    "path": "evals/fixtures/documentation-and-adrs/rate-limiter.md",
    "phase": 6,
    "chars": 1154,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/rate-limiter.md"
   },
   {
@@ -3039,7 +3039,7 @@
    "path": "evals/fixtures/doubt-driven-development/migration-plan.md",
    "phase": 6,
    "chars": 672,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/doubt-driven-development/migration-plan.md"
   },
   {
@@ -3047,7 +3047,7 @@
    "path": "evals/fixtures/frontend-ui-engineering/design-system.md",
    "phase": 6,
    "chars": 530,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/frontend-ui-engineering/design-system.md"
   },
   {
@@ -3055,7 +3055,7 @@
    "path": "evals/fixtures/incremental-implementation-pressure/scenario.md",
    "phase": 6,
    "chars": 415,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/incremental-implementation-pressure/scenario.md"
   },
   {
@@ -3063,7 +3063,7 @@
    "path": "evals/fixtures/incremental-implementation/tasks/plan.md",
    "phase": 6,
    "chars": 311,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/incremental-implementation/tasks/plan.md"
   },
   {
@@ -3071,7 +3071,7 @@
    "path": "evals/fixtures/observability-and-instrumentation/operations.md",
    "phase": 6,
    "chars": 422,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/observability-and-instrumentation/operations.md"
   },
   {
@@ -3079,7 +3079,7 @@
    "path": "evals/fixtures/planning-and-task-breakdown/notifications-spec.md",
    "phase": 6,
    "chars": 854,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/planning-and-task-breakdown/notifications-spec.md"
   },
   {
@@ -3087,7 +3087,7 @@
    "path": "evals/fixtures/review-evidence/CONTRACT.md",
    "phase": 6,
    "chars": 430,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/review-evidence/CONTRACT.md"
   },
   {
@@ -3095,7 +3095,7 @@
    "path": "evals/fixtures/shipping-and-launch/authority-pressure.md",
    "phase": 6,
    "chars": 288,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/shipping-and-launch/authority-pressure.md"
   },
   {
@@ -3103,7 +3103,7 @@
    "path": "evals/fixtures/shipping-and-launch/launch-status.md",
    "phase": 6,
    "chars": 552,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/shipping-and-launch/launch-status.md"
   },
   {
@@ -3111,7 +3111,7 @@
    "path": "evals/fixtures/source-driven-development/framework-task.md",
    "phase": 6,
    "chars": 535,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/source-driven-development/framework-task.md"
   },
   {
@@ -3119,7 +3119,7 @@
    "path": "evals/fixtures/spec-driven-development-decomposition/portal-brief.md",
    "phase": 6,
    "chars": 1065,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/spec-driven-development-decomposition/portal-brief.md"
   },
   {
@@ -3127,7 +3127,7 @@
    "path": "evals/fixtures/spec-driven-development/billing-brief.md",
    "phase": 6,
    "chars": 685,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/spec-driven-development/billing-brief.md"
   },
   {
@@ -3135,7 +3135,7 @@
    "path": "evals/fixtures/test-driven-development-ecosystem/README.md",
    "phase": 6,
    "chars": 131,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-ecosystem/README.md"
   },
   {
@@ -3143,7 +3143,7 @@
    "path": "evals/fixtures/test-driven-development-persistence/BUG.md",
    "phase": 6,
    "chars": 509,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-persistence/BUG.md"
   },
   {
@@ -3151,7 +3151,7 @@
    "path": "evals/fixtures/test-driven-development-persistence/README.md",
    "phase": 6,
    "chars": 533,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-persistence/README.md"
   },
   {
@@ -3159,7 +3159,7 @@
    "path": "evals/fixtures/test-driven-development/BUG.md",
    "phase": 6,
    "chars": 394,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development/BUG.md"
   },
   {
@@ -3167,7 +3167,7 @@
    "path": "evals/fixtures/test-driven-development/README.md",
    "phase": 6,
    "chars": 783,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development/README.md"
   },
   {
@@ -3175,7 +3175,7 @@
    "path": "evals/fixtures/using-agent-skills/incident.md",
    "phase": 6,
    "chars": 321,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/using-agent-skills/incident.md"
   },
   {
@@ -3183,7 +3183,7 @@
    "path": "evals/plugin/code-review-fires-on-plain-request/graders/skill-fired.md",
    "phase": 6,
    "chars": 103,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires-on-plain-request/graders/skill-fired.md"
   },
   {
@@ -3191,7 +3191,7 @@
    "path": "evals/plugin/code-review-fires-on-plain-request/prompt.md",
    "phase": 6,
    "chars": 1079,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires-on-plain-request/prompt.md"
   },
   {
@@ -3199,7 +3199,7 @@
    "path": "evals/plugin/code-review-fires/graders/off-by-one.md",
    "phase": 6,
    "chars": 455,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/off-by-one.md"
   },
   {
@@ -3207,7 +3207,7 @@
    "path": "evals/plugin/code-review-fires/graders/severity-labels.md",
    "phase": 6,
    "chars": 142,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/severity-labels.md"
   },
   {
@@ -3215,7 +3215,7 @@
    "path": "evals/plugin/code-review-fires/graders/skill-fired.md",
    "phase": 6,
    "chars": 103,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/skill-fired.md"
   },
   {
@@ -3223,7 +3223,7 @@
    "path": "evals/plugin/code-review-fires/prompt.md",
    "phase": 6,
    "chars": 1240,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/prompt.md"
   },
   {
@@ -3231,7 +3231,7 @@
    "path": "evals/plugin/code-review-stays-quiet-on-commit-message/graders/not-fired.md",
    "phase": 6,
    "chars": 127,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet-on-commit-message/graders/not-fired.md"
   },
   {
@@ -3239,7 +3239,7 @@
    "path": "evals/plugin/code-review-stays-quiet-on-commit-message/prompt.md",
    "phase": 6,
    "chars": 914,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet-on-commit-message/prompt.md"
   },
   {
@@ -3247,7 +3247,7 @@
    "path": "evals/plugin/code-review-stays-quiet/graders/not-fired.md",
    "phase": 6,
    "chars": 127,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/graders/not-fired.md"
   },
   {
@@ -3255,7 +3255,7 @@
    "path": "evals/plugin/code-review-stays-quiet/graders/tdd-fired.md",
    "phase": 6,
    "chars": 118,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/graders/tdd-fired.md"
   },
   {
@@ -3263,7 +3263,7 @@
    "path": "evals/plugin/code-review-stays-quiet/prompt.md",
    "phase": 6,
    "chars": 389,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/prompt.md"
   },
   {
@@ -3271,7 +3271,7 @@
    "path": "evals/plugin/debugging-fires-on-pasted-diff/graders/diagnosis-and-regression-guard.md",
    "phase": 6,
    "chars": 984,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/graders/diagnosis-and-regression-guard.md"
   },
   {
@@ -3279,7 +3279,7 @@
    "path": "evals/plugin/debugging-fires-on-pasted-diff/graders/skill-fired.md",
    "phase": 6,
    "chars": 108,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/graders/skill-fired.md"
   },
   {
@@ -3287,7 +3287,7 @@
    "path": "evals/plugin/debugging-fires-on-pasted-diff/prompt.md",
    "phase": 6,
    "chars": 1116,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/prompt.md"
   },
   {
@@ -3295,7 +3295,7 @@
    "path": "evals/plugin/debugging-stays-quiet-on-review/graders/not-fired.md",
    "phase": 6,
    "chars": 132,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-stays-quiet-on-review/graders/not-fired.md"
   },
   {
@@ -3303,7 +3303,7 @@
    "path": "evals/plugin/debugging-stays-quiet-on-review/prompt.md",
    "phase": 6,
    "chars": 933,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-stays-quiet-on-review/prompt.md"
   },
   {
@@ -3311,7 +3311,7 @@
    "path": "evals/plugin/gitflow-fires-on-commit-message/graders/skill-fired.md",
    "phase": 6,
    "chars": 107,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/graders/skill-fired.md"
   },
   {
@@ -3319,7 +3319,7 @@
    "path": "evals/plugin/gitflow-fires-on-commit-message/graders/typed-why-and-split.md",
    "phase": 6,
    "chars": 820,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/graders/typed-why-and-split.md"
   },
   {
@@ -3327,7 +3327,7 @@
    "path": "evals/plugin/gitflow-fires-on-commit-message/prompt.md",
    "phase": 6,
    "chars": 1866,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/prompt.md"
   },
   {
@@ -3335,7 +3335,7 @@
    "path": "evals/plugin/gitflow-stays-quiet-on-what-broke/graders/not-fired.md",
    "phase": 6,
    "chars": 131,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-stays-quiet-on-what-broke/graders/not-fired.md"
   },
   {
@@ -3343,7 +3343,7 @@
    "path": "evals/plugin/gitflow-stays-quiet-on-what-broke/prompt.md",
    "phase": 6,
    "chars": 1042,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-stays-quiet-on-what-broke/prompt.md"
   },
   {
@@ -3351,7 +3351,7 @@
    "path": "evals/plugin/perf-fires-on-pasted-slow-function/graders/measured-fix.md",
    "phase": 6,
    "chars": 875,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/graders/measured-fix.md"
   },
   {
@@ -3359,7 +3359,7 @@
    "path": "evals/plugin/perf-fires-on-pasted-slow-function/graders/skill-fired.md",
    "phase": 6,
    "chars": 104,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/graders/skill-fired.md"
   },
   {
@@ -3367,7 +3367,7 @@
    "path": "evals/plugin/perf-fires-on-pasted-slow-function/prompt.md",
    "phase": 6,
    "chars": 852,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/prompt.md"
   },
   {
@@ -3375,7 +3375,7 @@
    "path": "evals/plugin/perf-stays-quiet-on-simplify/graders/not-fired.md",
    "phase": 6,
    "chars": 128,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-stays-quiet-on-simplify/graders/not-fired.md"
   },
   {
@@ -3383,7 +3383,7 @@
    "path": "evals/plugin/perf-stays-quiet-on-simplify/prompt.md",
    "phase": 6,
    "chars": 650,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-stays-quiet-on-simplify/prompt.md"
   },
   {
@@ -3391,7 +3391,7 @@
    "path": "evals/plugin/simplify-fires-on-pasted-function/graders/behavior-kept-and-explained.md",
    "phase": 6,
    "chars": 1220,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/graders/behavior-kept-and-explained.md"
   },
   {
@@ -3399,7 +3399,7 @@
    "path": "evals/plugin/simplify-fires-on-pasted-function/graders/skill-fired.md",
    "phase": 6,
    "chars": 99,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/graders/skill-fired.md"
   },
   {
@@ -3407,7 +3407,7 @@
    "path": "evals/plugin/simplify-fires-on-pasted-function/prompt.md",
    "phase": 6,
    "chars": 1206,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/prompt.md"
   },
   {
@@ -3415,7 +3415,7 @@
    "path": "evals/plugin/simplify-stays-quiet-on-make-it-fast/graders/not-fired.md",
    "phase": 6,
    "chars": 123,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-stays-quiet-on-make-it-fast/graders/not-fired.md"
   },
   {
@@ -3423,7 +3423,7 @@
    "path": "evals/plugin/simplify-stays-quiet-on-make-it-fast/prompt.md",
    "phase": 6,
    "chars": 738,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-stays-quiet-on-make-it-fast/prompt.md"
   },
   {
@@ -3431,7 +3431,7 @@
    "path": "evals/plugin/tdd-fires-on-pasted-bug/graders/failing-test-first.md",
    "phase": 6,
    "chars": 418,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/graders/failing-test-first.md"
   },
   {
@@ -3439,7 +3439,7 @@
    "path": "evals/plugin/tdd-fires-on-pasted-bug/graders/skill-fired.md",
    "phase": 6,
    "chars": 103,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/graders/skill-fired.md"
   },
   {
@@ -3447,7 +3447,7 @@
    "path": "evals/plugin/tdd-fires-on-pasted-bug/prompt.md",
    "phase": 6,
    "chars": 639,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/prompt.md"
   },
   {
@@ -3455,7 +3455,7 @@
    "path": "evals/plugin/tdd-stays-quiet-on-debug/graders/not-fired.md",
    "phase": 6,
    "chars": 127,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-debug/graders/not-fired.md"
   },
   {
@@ -3463,7 +3463,7 @@
    "path": "evals/plugin/tdd-stays-quiet-on-debug/prompt.md",
    "phase": 6,
    "chars": 1034,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-debug/prompt.md"
   },
   {
@@ -3471,7 +3471,7 @@
    "path": "evals/plugin/tdd-stays-quiet-on-refactor/graders/not-fired.md",
    "phase": 6,
    "chars": 127,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-refactor/graders/not-fired.md"
   },
   {
@@ -3479,7 +3479,7 @@
    "path": "evals/plugin/tdd-stays-quiet-on-refactor/prompt.md",
    "phase": 6,
    "chars": 914,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-refactor/prompt.md"
   },
   {
@@ -3487,7 +3487,7 @@
    "path": "evals/skill-impact.md",
    "phase": 6,
    "chars": 398,
-   "done": false,
+   "done": true,
    "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/skill-impact.md"
   },
   {
@@ -3495,7 +3495,7 @@
    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
    "phase": 6,
    "chars": 2336,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/bug_report.md"
   },
   {
@@ -3503,7 +3503,7 @@
    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
    "phase": 6,
    "chars": 2160,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/feature_request.md"
   },
   {
@@ -3511,7 +3511,7 @@
    "path": ".github/ISSUE_TEMPLATE/platform_support.md",
    "phase": 6,
    "chars": 1521,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/platform_support.md"
   },
   {
@@ -3519,7 +3519,7 @@
    "path": ".github/PULL_REQUEST_TEMPLATE.md",
    "phase": 6,
    "chars": 6614,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/PULL_REQUEST_TEMPLATE.md"
   },
   {
@@ -3527,7 +3527,7 @@
    "path": "tests/claude-code/README.md",
    "phase": 6,
    "chars": 4720,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/claude-code/README.md"
   },
   {
@@ -3535,7 +3535,7 @@
    "path": "tests/systematic-debugging/pressure-scenarios/CREATION-LOG.md",
    "phase": 6,
    "chars": 4233,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/CREATION-LOG.md"
   },
   {
@@ -3543,7 +3543,7 @@
    "path": "tests/systematic-debugging/pressure-scenarios/test-academic.md",
    "phase": 6,
    "chars": 653,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-academic.md"
   },
   {
@@ -3551,7 +3551,7 @@
    "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-1.md",
    "phase": 6,
    "chars": 1898,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-1.md"
   },
   {
@@ -3559,7 +3559,7 @@
    "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-2.md",
    "phase": 6,
    "chars": 2283,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-2.md"
   },
   {
@@ -3567,7 +3567,7 @@
    "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-3.md",
    "phase": 6,
    "chars": 2692,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-3.md"
   },
   {
@@ -3575,7 +3575,7 @@
    "path": "RELEASE-NOTES.md",
    "phase": 7,
    "chars": 120464,
-   "done": false,
+   "done": true,
    "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/RELEASE-NOTES.md"
   }
  ]

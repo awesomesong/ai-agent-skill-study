@@ -44,6 +44,21 @@ def title_of(meta, body, path):
     return os.path.basename(path)
 
 
+def github_anchors(text):
+    """원문 제목들의 GitHub 앵커(#essential-checks 등)를 순서대로 돌려줍니다."""
+    _, body = frontmatter(text)
+    body = re.sub(r"^\s*(```|~~~).*?^\s*\1[^\n]*$", "", body, flags=re.S | re.M)
+    seen, out = {}, []
+    for m in re.finditer(r"^#{1,6}\s+(.*?)\s*#*\s*$", body, re.M):
+        t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", m.group(1))
+        t = re.sub(r"<[^>]+>", "", t).lower()
+        t = re.sub(r"[^\w\- ]", "", t).replace(" ", "-")
+        n = seen.get(t, 0)
+        seen[t] = n + 1
+        out.append(t if n == 0 else f"{t}-{n}")
+    return out
+
+
 def main():
     files = scan()
     plan = write_plan(files)
@@ -64,6 +79,7 @@ def main():
             "md": os.path.relpath(f["dest"], ROOT),
             "original": f["original"],
             "body": body,
+            "anchors": github_anchors(open(f["source"], encoding="utf-8").read()),
         })
     data = {
         "docs": docs,
@@ -175,8 +191,10 @@ function esc(s) {
 }
 
 // 문서 안의 상대 경로 링크: 번역본이 있으면 번역본으로, 없으면 GitHub 원문으로 보냅니다.
+let headingNo = 0;
 function resolveHref(u) {
-  if (/^(https?:|mailto:|#)/.test(u) || !current) return u;
+  if (/^(https?:|mailto:)/.test(u) || !current) return u;
+  if (u.startsWith('#')) return 'anchor:' + u.slice(1);
   const [pathPart, anchor] = u.split('#');
   const parts = (current.path.split('/').slice(0, -1).join('/') + '/' + pathPart).split('/');
   const out = [];
@@ -197,11 +215,12 @@ function inline(s) {
   s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g, (_, a, u) => '<img alt="' + a + '" src="' + resolveHref(u.replace(/&amp;/g, '&')).replace('/blob/', '/raw/') + '">');
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)(?:\s+&quot;[^)]*&quot;)?\)/g, (_, t, u) => {
     const h = resolveHref(u.replace(/&amp;/g, '&'));
+    if (h.startsWith('anchor:')) return '<a href="#" data-anchor="' + esc(decodeURIComponent(h.slice(7)).toLowerCase()) + '">' + t + '</a>';
     const ext = /^https?:/.test(h);
     return '<a href="' + esc(h) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + t + '</a>';
   });
   s = s.replace(/&lt;(https?:\/\/[^&\s]+)&gt;/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
-  s = s.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>').replace(/__([^_]+?)__/g, '<strong>$1</strong>');
+  s = s.replace(/\*\*((?:[^*]|\*(?!\*))+?)\*\*/g, '<strong>$1</strong>').replace(/__([^_]+?)__/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<em>$2</em>');
   s = s.replace(/~~([^~]+)~~/g, '<del>$1</del>');
   return s.replace(/\u0000(\d+)\u0000/g, (_, i) => '<code>' + esc(codes[+i]) + '</code>');
@@ -232,14 +251,19 @@ function render(md) {
     let m;
     if ((m = line.match(/^(\s*)(```+|~~~+)\s*([\w+-]*)/))) {
       const fence = m[2], ind = m[1].length; const buf = []; i++;
-      while (i < lines.length && !lines[i].trim().startsWith(fence)) { buf.push(lines[i].slice(Math.min(ind, lines[i].search(/\S|$/)))); i++; }
+      const isClose = l => { const c = l.match(/^(\s*)(`+|~+)\s*$/); return c && c[2][0] === fence[0] && c[2].length >= fence.length && c[1].length - ind <= 3; };
+      while (i < lines.length && !isClose(lines[i])) { buf.push(lines[i].slice(Math.min(ind, lines[i].search(/\S|$/)))); i++; }
       i++;
       out += '<pre><code' + (m[3] ? ' data-lang="' + esc(m[3]) + '"' : '') + '>' + esc(buf.join('\n')) + '</code></pre>';
       continue;
     }
     if ((m = line.match(/^(#{1,6})\s+(.*?)\s*#*\s*$/))) {
       const n = m[1].length;
-      out += `<h${n}>${inline(m[2])}</h${n}>`; i++; continue;
+      const slug = current && current.anchors ? current.anchors[headingNo] : '';
+      headingNo++;
+      const kslug = m[2].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').toLowerCase()
+        .replace(/[^\p{L}\p{N}_\- ]/gu, '').replace(/ /g, '-');
+      out += `<h${n}${slug ? ` data-slug="${esc(slug)}"` : ''} data-kslug="${esc(kslug)}">${inline(m[2])}</h${n}>`; i++; continue;
     }
     if (/^\s*([-*_])(\s*\1){2,}\s*$/.test(line)) { out += '<hr>'; i++; continue; }
     if (/^\s*<\/?(details|summary|div|br|p|img|table|sub|sup|kbd|picture|source|a|h\d)\b/i.test(line)) {
@@ -361,13 +385,24 @@ function show() {
     view.innerHTML = `<div class="meta"><div class="proj">${esc(d.projectName)} · ${d.phase}단계 ${esc(ph.title)} · <code>${esc(d.path)}</code></div><h1>${esc(d.title)}</h1>` +
       (d.description ? `<p>${inline(d.description)}</p>` : '') +
       `<div class="links"><a href="${esc(d.original)}" target="_blank" rel="noopener">영어 원문 (GitHub)</a><a href="${esc(d.md)}">번역 Markdown 파일</a><a href="index.html#translation">가이드의 번역 진행표</a></div></div>` +
-      `<div class="doc">${render(d.body)}</div>`;
+      `<div class="doc">${(headingNo = 0, render(d.body))}</div>`;
+    // 제목 수가 원문과 다르면 순서로 맞춘 앵커를 믿을 수 없으므로 지웁니다.
+    if (headingNo !== d.anchors.length) view.querySelectorAll('.doc [data-slug]').forEach(h => h.removeAttribute('data-slug'));
   }
   buildNav();
   const a = nav.querySelector('[aria-current]');
   if (a) a.scrollIntoView({ block: 'nearest' });
   window.scrollTo(0, 0);
 }
+// 문서 안 목차 링크: 원문 앵커와 같은 순서의 번역 제목으로 이동합니다.
+document.getElementById('view').addEventListener('click', e => {
+  const a = e.target.closest('a[data-anchor]');
+  if (!a) return;
+  e.preventDefault();
+  const hs = [...document.querySelectorAll('.doc [data-kslug]')];
+  const h = hs.find(x => x.dataset.slug === a.dataset.anchor) || hs.find(x => x.dataset.kslug === a.dataset.anchor);
+  if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 q.addEventListener('input', buildNav);
 proj.addEventListener('change', buildNav);
 window.addEventListener('hashchange', show);
