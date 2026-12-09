@@ -1,0 +1,3582 @@
+{
+ "phases": [
+  {
+   "phase": 0,
+   "title": "스킬 본문",
+   "description": "세 프로젝트의 SKILL.md. 스킬이 언제 쓰이고 어떤 절차를 따르는지 담은 핵심 문서입니다.",
+   "total": 104,
+   "done": 104,
+   "chars": 726200
+  },
+  {
+   "phase": 1,
+   "title": "프로젝트 개요와 사용 가이드",
+   "description": "README, 에이전트 지침(AGENTS·CLAUDE·GEMINI), docs/ 아래의 설치·사용·구조 안내입니다.",
+   "total": 42,
+   "done": 42,
+   "chars": 395639
+  },
+  {
+   "phase": 2,
+   "title": "명령·에이전트·자동화",
+   "description": "/plan 같은 슬래시 명령, 역할별 에이전트 정의, 훅 설명, pstack의 benny 자동화입니다.",
+   "total": 29,
+   "done": 0,
+   "chars": 105257
+  },
+  {
+   "phase": 3,
+   "title": "스킬 보조 문서",
+   "description": "SKILL.md가 필요할 때 읽으라고 연결하는 참고 자료·프롬프트·작업별 절차(playbook)입니다.",
+   "total": 114,
+   "done": 0,
+   "chars": 598718
+  },
+  {
+   "phase": 4,
+   "title": "statechart 스킬 자료",
+   "description": "pstack statechart 스킬의 상태 차트 전용 참고 문서입니다.",
+   "total": 44,
+   "done": 0,
+   "chars": 33832
+  },
+  {
+   "phase": 5,
+   "title": "설계·계획 기록",
+   "description": "Superpowers가 기능을 바꿀 때 남긴 설계 명세와 구현 계획입니다.",
+   "total": 27,
+   "done": 0,
+   "chars": 335565
+  },
+  {
+   "phase": 6,
+   "title": "평가·테스트 자료",
+   "description": "스킬 평가(evals)용 모의 상황, 테스트 시나리오, 이슈 템플릿입니다.",
+   "total": 78,
+   "done": 0,
+   "chars": 95455
+  },
+  {
+   "phase": 7,
+   "title": "변경 기록",
+   "description": "Superpowers의 버전별 변경 사항(RELEASE-NOTES)입니다.",
+   "total": 1,
+   "done": 0,
+   "chars": 120464
+  }
+ ],
+ "files": [
+  {
+   "project": "agent-skills",
+   "path": "skills/accessibility-engineering/SKILL.md",
+   "phase": 0,
+   "chars": 7804,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/api-and-interface-design/SKILL.md",
+   "phase": 0,
+   "chars": 14860,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/api-and-interface-design/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/browser-testing-with-devtools/SKILL.md",
+   "phase": 0,
+   "chars": 14080,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/browser-testing-with-devtools/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/ci-cd-and-automation/SKILL.md",
+   "phase": 0,
+   "chars": 11353,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/code-review-and-quality/SKILL.md",
+   "phase": 0,
+   "chars": 21684,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/code-simplification/SKILL.md",
+   "phase": 0,
+   "chars": 13671,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-simplification/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/constraint-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 22153,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/constraint-driven-development/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/context-engineering/SKILL.md",
+   "phase": 0,
+   "chars": 15184,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/debugging-and-error-recovery/SKILL.md",
+   "phase": 0,
+   "chars": 10949,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/deprecation-and-migration/SKILL.md",
+   "phase": 0,
+   "chars": 12731,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/deprecation-and-migration/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/documentation-and-adrs/SKILL.md",
+   "phase": 0,
+   "chars": 13639,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/doubt-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 16665,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/doubt-driven-development/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/frontend-ui-engineering/SKILL.md",
+   "phase": 0,
+   "chars": 12541,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/frontend-ui-engineering/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/git-workflow-and-versioning/SKILL.md",
+   "phase": 0,
+   "chars": 14388,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/git-workflow-and-versioning/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/idea-refine/SKILL.md",
+   "phase": 0,
+   "chars": 9374,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/incremental-implementation/SKILL.md",
+   "phase": 0,
+   "chars": 9330,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/incremental-implementation/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/interview-me/SKILL.md",
+   "phase": 0,
+   "chars": 15034,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/interview-me/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/observability-and-instrumentation/SKILL.md",
+   "phase": 0,
+   "chars": 13891,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/observability-and-instrumentation/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/performance-optimization/SKILL.md",
+   "phase": 0,
+   "chars": 16723,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/planning-and-task-breakdown/SKILL.md",
+   "phase": 0,
+   "chars": 10594,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/security-and-hardening/SKILL.md",
+   "phase": 0,
+   "chars": 17566,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/shipping-and-launch/SKILL.md",
+   "phase": 0,
+   "chars": 11517,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/source-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 10237,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/source-driven-development/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/spec-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 16869,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/spec-driven-development/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/test-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 16757,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/using-agent-skills/SKILL.md",
+   "phase": 0,
+   "chars": 9969,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/using-agent-skills/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/brainstorming/SKILL.md",
+   "phase": 0,
+   "chars": 15190,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/SKILL.md",
+   "phase": 0,
+   "chars": 6920,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/dispatching-parallel-agents/SKILL.md",
+   "phase": 0,
+   "chars": 6052,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/executing-plans/SKILL.md",
+   "phase": 0,
+   "chars": 18258,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/finishing-a-development-branch/SKILL.md",
+   "phase": 0,
+   "chars": 7729,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/receiving-code-review/SKILL.md",
+   "phase": 0,
+   "chars": 6165,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/receiving-code-review/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/requesting-code-review/SKILL.md",
+   "phase": 0,
+   "chars": 2970,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 19625,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/systematic-debugging/SKILL.md",
+   "phase": 0,
+   "chars": 9506,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/test-driven-development/SKILL.md",
+   "phase": 0,
+   "chars": 9556,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-git-worktrees/SKILL.md",
+   "phase": 0,
+   "chars": 6803,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/SKILL.md",
+   "phase": 0,
+   "chars": 3180,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/verification-before-completion/SKILL.md",
+   "phase": 0,
+   "chars": 3598,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-plans/SKILL.md",
+   "phase": 0,
+   "chars": 10317,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/SKILL.md",
+   "phase": 0,
+   "chars": 16698,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/reproduce-and-fix-issues/SKILL.md",
+   "phase": 0,
+   "chars": 14225,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/setup-benny/SKILL.md",
+   "phase": 0,
+   "chars": 13984,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/setup-benny/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/triage-issue-reports/SKILL.md",
+   "phase": 0,
+   "chars": 10307,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/triage-issue-reports/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/architect/SKILL.md",
+   "phase": 0,
+   "chars": 722,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/architect/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/arena/SKILL.md",
+   "phase": 0,
+   "chars": 4601,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/arena/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/automate-me/SKILL.md",
+   "phase": 0,
+   "chars": 7270,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/automate-me/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/benchmark-checklist/SKILL.md",
+   "phase": 0,
+   "chars": 4965,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/benchmark-checklist/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/blast-radius/SKILL.md",
+   "phase": 0,
+   "chars": 3819,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/blast-radius/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/bro/SKILL.md",
+   "phase": 0,
+   "chars": 267,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/bro/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/correct/SKILL.md",
+   "phase": 0,
+   "chars": 2478,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/correct/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/create-formal-verification-skill/SKILL.md",
+   "phase": 0,
+   "chars": 5626,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-formal-verification-skill/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/create-verification-skill/SKILL.md",
+   "phase": 0,
+   "chars": 6523,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/figure-it-out/SKILL.md",
+   "phase": 0,
+   "chars": 4084,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/figure-it-out/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/how/SKILL.md",
+   "phase": 0,
+   "chars": 1207,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/how/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/in-your-own-words/SKILL.md",
+   "phase": 0,
+   "chars": 315,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/in-your-own-words/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/interrogate/SKILL.md",
+   "phase": 0,
+   "chars": 2314,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/interrogate/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/ketchup-video/SKILL.md",
+   "phase": 0,
+   "chars": 3887,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/ketchup-video/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/ketchup/SKILL.md",
+   "phase": 0,
+   "chars": 6426,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/ketchup/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/maintain-formal-verification-skill/SKILL.md",
+   "phase": 0,
+   "chars": 7012,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/maintain-formal-verification-skill/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/maintain-verification-skill/SKILL.md",
+   "phase": 0,
+   "chars": 4890,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/maintain-verification-skill/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/make-bot-ui/SKILL.md",
+   "phase": 0,
+   "chars": 4649,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/make-bot-ui/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/no-comments/SKILL.md",
+   "phase": 0,
+   "chars": 2668,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/no-comments/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/no-prose/SKILL.md",
+   "phase": 0,
+   "chars": 4332,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/no-prose/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-help/SKILL.md",
+   "phase": 0,
+   "chars": 15960,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-help/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/SKILL.md",
+   "phase": 0,
+   "chars": 11200,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-attack-the-premise/SKILL.md",
+   "phase": 0,
+   "chars": 958,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-attack-the-premise/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-boundary-discipline/SKILL.md",
+   "phase": 0,
+   "chars": 911,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-boundary-discipline/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-build-the-lever/SKILL.md",
+   "phase": 0,
+   "chars": 1127,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-build-the-lever/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+   "phase": 0,
+   "chars": 558,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-encode-lessons-in-structure/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+   "phase": 0,
+   "chars": 395,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-exhaust-the-design-space/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-experience-first/SKILL.md",
+   "phase": 0,
+   "chars": 1184,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-experience-first/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-explain-the-number/SKILL.md",
+   "phase": 0,
+   "chars": 1200,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-explain-the-number/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-fix-root-causes/SKILL.md",
+   "phase": 0,
+   "chars": 1060,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-fix-root-causes/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-foundational-thinking/SKILL.md",
+   "phase": 0,
+   "chars": 807,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-foundational-thinking/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-guard-the-context-window/SKILL.md",
+   "phase": 0,
+   "chars": 519,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-guard-the-context-window/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-laziness-protocol/SKILL.md",
+   "phase": 0,
+   "chars": 552,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-laziness-protocol/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-make-operations-idempotent/SKILL.md",
+   "phase": 0,
+   "chars": 1052,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-make-operations-idempotent/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+   "phase": 0,
+   "chars": 637,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-minimize-reader-load/SKILL.md",
+   "phase": 0,
+   "chars": 1004,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-minimize-reader-load/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-model-the-domain/SKILL.md",
+   "phase": 0,
+   "chars": 1035,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-model-the-domain/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-never-block-on-the-human/SKILL.md",
+   "phase": 0,
+   "chars": 910,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-never-block-on-the-human/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+   "phase": 0,
+   "chars": 1078,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-outcome-oriented-execution/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-prove-it-works/SKILL.md",
+   "phase": 0,
+   "chars": 768,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-prove-it-works/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+   "phase": 0,
+   "chars": 758,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-redesign-from-first-principles/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+   "phase": 0,
+   "chars": 947,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+   "phase": 0,
+   "chars": 883,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-sequence-verifiable-units/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-subtract-before-you-add/SKILL.md",
+   "phase": 0,
+   "chars": 909,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-subtract-before-you-add/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+   "phase": 0,
+   "chars": 1408,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-test-behavior-not-implementation/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/principle-type-system-discipline/SKILL.md",
+   "phase": 0,
+   "chars": 1036,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/principle-type-system-discipline/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/recall/SKILL.md",
+   "phase": 0,
+   "chars": 5176,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/recall/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/reflect/SKILL.md",
+   "phase": 0,
+   "chars": 1396,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/reflect/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/reframe/SKILL.md",
+   "phase": 0,
+   "chars": 1330,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/reframe/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/setup-pstack/SKILL.md",
+   "phase": 0,
+   "chars": 8745,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/setup-pstack/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/sharpen/SKILL.md",
+   "phase": 0,
+   "chars": 816,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/sharpen/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/show-me-your-work/SKILL.md",
+   "phase": 0,
+   "chars": 6522,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/show-me-your-work/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/SKILL.md",
+   "phase": 0,
+   "chars": 13297,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/swarm/SKILL.md",
+   "phase": 0,
+   "chars": 2718,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/swarm/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/tdd/SKILL.md",
+   "phase": 0,
+   "chars": 3143,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/tdd/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/teach/SKILL.md",
+   "phase": 0,
+   "chars": 5370,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/teach/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/technical-writing/SKILL.md",
+   "phase": 0,
+   "chars": 4434,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/technical-writing/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/typescript-best-practices/SKILL.md",
+   "phase": 0,
+   "chars": 2765,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/typescript-best-practices/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/unslop/SKILL.md",
+   "phase": 0,
+   "chars": 2380,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/unslop/SKILL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/why/SKILL.md",
+   "phase": 0,
+   "chars": 551,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/why/SKILL.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "AGENTS.md",
+   "phase": 1,
+   "chars": 5414,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/AGENTS.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "CLAUDE.md",
+   "phase": 1,
+   "chars": 4332,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/CLAUDE.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "CONTRIBUTING.md",
+   "phase": 1,
+   "chars": 9470,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/CONTRIBUTING.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "README.md",
+   "phase": 1,
+   "chars": 25316,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/adoption-guide.md",
+   "phase": 1,
+   "chars": 11532,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/adoption-guide.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/advanced-per-agent-configuration.md",
+   "phase": 1,
+   "chars": 7326,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/advanced-per-agent-configuration.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/agents.md",
+   "phase": 1,
+   "chars": 7374,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/agents.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/antigravity-setup.md",
+   "phase": 1,
+   "chars": 7024,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/antigravity-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/codex-setup.md",
+   "phase": 1,
+   "chars": 2441,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/codex-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/commandcode-setup.md",
+   "phase": 1,
+   "chars": 2433,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/commandcode-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/comparison.md",
+   "phase": 1,
+   "chars": 15393,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/comparison.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/copilot-cli-setup.md",
+   "phase": 1,
+   "chars": 3811,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/copilot-cli-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/copilot-setup.md",
+   "phase": 1,
+   "chars": 11552,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/copilot-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/cursor-setup.md",
+   "phase": 1,
+   "chars": 8910,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/cursor-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/developer-onboarding.md",
+   "phase": 1,
+   "chars": 9942,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/developer-onboarding.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/gemini-cli-setup.md",
+   "phase": 1,
+   "chars": 5994,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/gemini-cli-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/getting-started.md",
+   "phase": 1,
+   "chars": 10757,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/getting-started.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/opencode-setup.md",
+   "phase": 1,
+   "chars": 9112,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/opencode-setup.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/other-hosts.md",
+   "phase": 1,
+   "chars": 934,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/other-hosts.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/skill-anatomy.md",
+   "phase": 1,
+   "chars": 11811,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/skill-anatomy.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "docs/windsurf-setup.md",
+   "phase": 1,
+   "chars": 1467,
+   "done": true,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/docs/windsurf-setup.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "AGENTS.md",
+   "phase": 1,
+   "chars": 9877,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/AGENTS.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "CODE_OF_CONDUCT.md",
+   "phase": 1,
+   "chars": 13720,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/CODE_OF_CONDUCT.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "GEMINI.md",
+   "phase": 1,
+   "chars": 92,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/GEMINI.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "README.md",
+   "phase": 1,
+   "chars": 14835,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/README.kimi.md",
+   "phase": 1,
+   "chars": 2691,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/README.kimi.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/README.opencode.md",
+   "phase": 1,
+   "chars": 9044,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/README.opencode.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/porting-to-a-new-harness.md",
+   "phase": 1,
+   "chars": 52326,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/porting-to-a-new-harness.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/testing.md",
+   "phase": 1,
+   "chars": 3017,
+   "done": true,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/testing.md"
+  },
+  {
+   "project": "pstack",
+   "path": "README.md",
+   "phase": 1,
+   "chars": 28945,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/README.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/01-setup.md",
+   "phase": 1,
+   "chars": 5601,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/01-setup.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/02-poteto-mode.md",
+   "phase": 1,
+   "chars": 8678,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/02-poteto-mode.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/03-understand.md",
+   "phase": 1,
+   "chars": 5062,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/03-understand.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/04-design.md",
+   "phase": 1,
+   "chars": 8553,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/04-design.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/05-build-and-clean.md",
+   "phase": 1,
+   "chars": 5720,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/05-build-and-clean.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/06-verify-and-ship.md",
+   "phase": 1,
+   "chars": 13484,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/06-verify-and-ship.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/07-overnight.md",
+   "phase": 1,
+   "chars": 9506,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/07-overnight.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/08-principles.md",
+   "phase": 1,
+   "chars": 5868,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/08-principles.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/09-make-it-yours.md",
+   "phase": 1,
+   "chars": 8822,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/09-make-it-yours.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/10-recipes-and-pitfalls.md",
+   "phase": 1,
+   "chars": 8784,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/10-recipes-and-pitfalls.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/guide/README.md",
+   "phase": 1,
+   "chars": 2649,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/guide/README.md"
+  },
+  {
+   "project": "pstack",
+   "path": "docs/harness/claude-code.md",
+   "phase": 1,
+   "chars": 6020,
+   "done": true,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/docs/harness/claude-code.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/a11y.md",
+   "phase": 2,
+   "chars": 1553,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/a11y.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/build.md",
+   "phase": 2,
+   "chars": 4755,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/build.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/code-simplify.md",
+   "phase": 2,
+   "chars": 1081,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/code-simplify.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/constraints.md",
+   "phase": 2,
+   "chars": 2785,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/constraints.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/plan.md",
+   "phase": 2,
+   "chars": 1026,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/plan.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/review.md",
+   "phase": 2,
+   "chars": 867,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/review.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/ship.md",
+   "phase": 2,
+   "chars": 4589,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/ship.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/spec.md",
+   "phase": 2,
+   "chars": 1383,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/spec.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/test.md",
+   "phase": 2,
+   "chars": 694,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/test.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/commands/webperf.md",
+   "phase": 2,
+   "chars": 2122,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/commands/webperf.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": ".claude/rules/skills-contributing.md",
+   "phase": 2,
+   "chars": 988,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/.claude/rules/skills-contributing.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "agents/accessibility-auditor.md",
+   "phase": 2,
+   "chars": 7604,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/accessibility-auditor.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "agents/code-reviewer.md",
+   "phase": 2,
+   "chars": 4040,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/code-reviewer.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "agents/security-auditor.md",
+   "phase": 2,
+   "chars": 4984,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/security-auditor.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "agents/test-engineer.md",
+   "phase": 2,
+   "chars": 3335,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/test-engineer.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "agents/web-performance-auditor.md",
+   "phase": 2,
+   "chars": 12418,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/agents/web-performance-auditor.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "hooks/SDD-CACHE.md",
+   "phase": 2,
+   "chars": 8787,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/hooks/SDD-CACHE.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "hooks/SIMPLIFY-IGNORE.md",
+   "phase": 2,
+   "chars": 4972,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/hooks/SIMPLIFY-IGNORE.md"
+  },
+  {
+   "project": "superpowers",
+   "path": ".opencode/INSTALL.md",
+   "phase": 2,
+   "chars": 5343,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.opencode/INSTALL.md"
+  },
+  {
+   "project": "pstack",
+   "path": "agents/comment-sicko.md",
+   "phase": 2,
+   "chars": 2219,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/agents/comment-sicko.md"
+  },
+  {
+   "project": "pstack",
+   "path": "agents/poteto-agent.md",
+   "phase": 2,
+   "chars": 1350,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/agents/poteto-agent.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/FOR_AGENTS.md",
+   "phase": 2,
+   "chars": 7446,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/FOR_AGENTS.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/README.md",
+   "phase": 2,
+   "chars": 1321,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/README.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/reproduce-and-fix-issues/references/control-adapter.md",
+   "phase": 2,
+   "chars": 5517,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/control-adapter.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/reproduce-and-fix-issues/references/feature-map.example.md",
+   "phase": 2,
+   "chars": 5646,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/feature-map.example.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/reproduce-and-fix-issues/references/verify-existing-fix.md",
+   "phase": 2,
+   "chars": 3149,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/reproduce-and-fix-issues/references/verify-existing-fix.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/skills/triage-issue-reports/references/routing.example.md",
+   "phase": 2,
+   "chars": 1892,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/skills/triage-issue-reports/references/routing.example.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/templates/reproduce-automation-prompt.md",
+   "phase": 2,
+   "chars": 1822,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/templates/reproduce-automation-prompt.md"
+  },
+  {
+   "project": "pstack",
+   "path": "automations/benny/templates/triage-automation-prompt.md",
+   "phase": 2,
+   "chars": 1569,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/automations/benny/templates/triage-automation-prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/accessibility-checklist.md",
+   "phase": 3,
+   "chars": 5555,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/accessibility-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/agent-first-clis.md",
+   "phase": 3,
+   "chars": 4812,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/agent-first-clis.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/definition-of-done.md",
+   "phase": 3,
+   "chars": 3798,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/definition-of-done.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/observability-checklist.md",
+   "phase": 3,
+   "chars": 5105,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/observability-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/orchestration-patterns.md",
+   "phase": 3,
+   "chars": 17988,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/orchestration-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/performance-checklist.md",
+   "phase": 3,
+   "chars": 13241,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/performance-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/security-checklist.md",
+   "phase": 3,
+   "chars": 14973,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/security-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "references/testing-patterns.md",
+   "phase": 3,
+   "chars": 7479,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/references/testing-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/accessibility-engineering/references/shared/accessibility-checklist.md",
+   "phase": 3,
+   "chars": 5555,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/references/shared/accessibility-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/code-review-and-quality/references/shared/agent-first-clis.md",
+   "phase": 3,
+   "chars": 4812,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/agent-first-clis.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/code-review-and-quality/references/shared/performance-checklist.md",
+   "phase": 3,
+   "chars": 13241,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/performance-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/code-review-and-quality/references/shared/security-checklist.md",
+   "phase": 3,
+   "chars": 14973,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/references/shared/security-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/constraint-driven-development/references/floor-guard.md",
+   "phase": 3,
+   "chars": 11500,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/constraint-driven-development/references/floor-guard.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/context-engineering/references/shared/agent-first-clis.md",
+   "phase": 3,
+   "chars": 4812,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering/references/shared/agent-first-clis.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/debugging-and-error-recovery/references/shared/agent-first-clis.md",
+   "phase": 3,
+   "chars": 4812,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery/references/shared/agent-first-clis.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/doubt-driven-development/references/shared/orchestration-patterns.md",
+   "phase": 3,
+   "chars": 17988,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/doubt-driven-development/references/shared/orchestration-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
+   "phase": 3,
+   "chars": 5555,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md",
+   "phase": 3,
+   "chars": 4812,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/git-workflow-and-versioning/references/shared/agent-first-clis.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/idea-refine/examples.md",
+   "phase": 3,
+   "chars": 20182,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/examples.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/idea-refine/frameworks.md",
+   "phase": 3,
+   "chars": 5394,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/frameworks.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/idea-refine/refinement-criteria.md",
+   "phase": 3,
+   "chars": 5718,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine/refinement-criteria.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/incremental-implementation/references/shared/definition-of-done.md",
+   "phase": 3,
+   "chars": 3798,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/incremental-implementation/references/shared/definition-of-done.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/observability-and-instrumentation/references/shared/observability-checklist.md",
+   "phase": 3,
+   "chars": 5105,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/observability-and-instrumentation/references/shared/observability-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/performance-optimization/references/optimization-patterns.md",
+   "phase": 3,
+   "chars": 9681,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/references/optimization-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/performance-optimization/references/shared/performance-checklist.md",
+   "phase": 3,
+   "chars": 13241,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/references/shared/performance-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/planning-and-task-breakdown/references/shared/definition-of-done.md",
+   "phase": 3,
+   "chars": 3798,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown/references/shared/definition-of-done.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/security-and-hardening/references/hardening-patterns.md",
+   "phase": 3,
+   "chars": 13954,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/references/hardening-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/security-and-hardening/references/shared/security-checklist.md",
+   "phase": 3,
+   "chars": 14973,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/references/shared/security-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/shipping-and-launch/references/shared/accessibility-checklist.md",
+   "phase": 3,
+   "chars": 5555,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/accessibility-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/shipping-and-launch/references/shared/definition-of-done.md",
+   "phase": 3,
+   "chars": 3798,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/definition-of-done.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/shipping-and-launch/references/shared/performance-checklist.md",
+   "phase": 3,
+   "chars": 13241,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/performance-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/shipping-and-launch/references/shared/security-checklist.md",
+   "phase": 3,
+   "chars": 14973,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/references/shared/security-checklist.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/test-driven-development/references/shared/testing-patterns.md",
+   "phase": 3,
+   "chars": 7479,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development/references/shared/testing-patterns.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "skills/using-agent-skills/references/shared/definition-of-done.md",
+   "phase": 3,
+   "chars": 3798,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/using-agent-skills/references/shared/definition-of-done.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/brainstorming/builder-check-prompt.md",
+   "phase": 3,
+   "chars": 881,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/builder-check-prompt.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/brainstorming/visual-companion.md",
+   "phase": 3,
+   "chars": 13333,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/visual-companion.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/analyst-common.md",
+   "phase": 3,
+   "chars": 1578,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/analyst-common.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/cost-and-time.md",
+   "phase": 3,
+   "chars": 1640,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/cost-and-time.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/plan-adherence.md",
+   "phase": 3,
+   "chars": 1637,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/plan-adherence.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/quality-evidence.md",
+   "phase": 3,
+   "chars": 1474,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/quality-evidence.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/repeated-work.md",
+   "phase": 3,
+   "chars": 1469,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/repeated-work.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/request-conflicts.md",
+   "phase": 3,
+   "chars": 1011,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/request-conflicts.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/scrub-audit.md",
+   "phase": 3,
+   "chars": 1359,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/scrub-audit.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/scrub.md",
+   "phase": 3,
+   "chars": 1467,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/scrub.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/similar-session.md",
+   "phase": 3,
+   "chars": 1695,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/similar-session.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/skill-timeline.md",
+   "phase": 3,
+   "chars": 1646,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/skill-timeline.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/prompts/stumbles.md",
+   "phase": 3,
+   "chars": 1330,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/prompts/stumbles.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/references/context-safety.md",
+   "phase": 3,
+   "chars": 986,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/context-safety.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/references/github-issues.md",
+   "phase": 3,
+   "chars": 1636,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/github-issues.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/references/redaction-policy.md",
+   "phase": 3,
+   "chars": 2241,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/redaction-policy.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/references/session-discovery.md",
+   "phase": 3,
+   "chars": 1859,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/references/session-discovery.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/templates/bundle-README.md",
+   "phase": 3,
+   "chars": 3652,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/bundle-README.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/templates/case.md",
+   "phase": 3,
+   "chars": 2977,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/case.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/templates/issue.md",
+   "phase": 3,
+   "chars": 2680,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/issue.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/diagnosing-superpowers/templates/report.md",
+   "phase": 3,
+   "chars": 2349,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers/templates/report.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/requesting-code-review/code-reviewer.md",
+   "phase": 3,
+   "chars": 6437,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/code-reviewer.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/implementer-prompt.md",
+   "phase": 3,
+   "chars": 6323,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/implementer-prompt.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/re-review-prompt.md",
+   "phase": 3,
+   "chars": 4801,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/re-review-prompt.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/batching.md",
+   "phase": 3,
+   "chars": 579,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/batching.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/cannot-verify.md",
+   "phase": 3,
+   "chars": 505,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/cannot-verify.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/final-review.md",
+   "phase": 3,
+   "chars": 2564,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/final-review.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/fix-loop.md",
+   "phase": 3,
+   "chars": 4274,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/fix-loop.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/handling-reports.md",
+   "phase": 3,
+   "chars": 1062,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/handling-reports.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/preflight.md",
+   "phase": 3,
+   "chars": 1343,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/preflight.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/references/resuming.md",
+   "phase": 3,
+   "chars": 608,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/resuming.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/subagent-driven-development/task-reviewer-prompt.md",
+   "phase": 3,
+   "chars": 9105,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/task-reviewer-prompt.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/systematic-debugging/condition-based-waiting.md",
+   "phase": 3,
+   "chars": 3498,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/condition-based-waiting.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/systematic-debugging/defense-in-depth.md",
+   "phase": 3,
+   "chars": 3648,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/defense-in-depth.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/systematic-debugging/root-cause-tracing.md",
+   "phase": 3,
+   "chars": 5313,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/root-cause-tracing.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/test-driven-development/writing-good-tests.md",
+   "phase": 3,
+   "chars": 8212,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/writing-good-tests.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/antigravity-tools.md",
+   "phase": 3,
+   "chars": 1485,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/antigravity-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/claude-code-tools.md",
+   "phase": 3,
+   "chars": 1463,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/claude-code-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/codex-tools.md",
+   "phase": 3,
+   "chars": 4730,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/codex-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/gemini-tools.md",
+   "phase": 3,
+   "chars": 4594,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/gemini-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/hermes-tools.md",
+   "phase": 3,
+   "chars": 1964,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/hermes-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/muse-tools.md",
+   "phase": 3,
+   "chars": 1906,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/muse-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/using-superpowers/references/pi-tools.md",
+   "phase": 3,
+   "chars": 1242,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/pi-tools.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "phase": 3,
+   "chars": 5423,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/CLAUDE_MD_TESTING.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/anthropic-best-practices.md",
+   "phase": 3,
+   "chars": 46055,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/anthropic-best-practices.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/bulletproofing.md",
+   "phase": 3,
+   "chars": 2575,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/bulletproofing.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/discovery.md",
+   "phase": 3,
+   "chars": 7564,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/discovery.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/flowcharts.md",
+   "phase": 3,
+   "chars": 1256,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/flowcharts.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/persuasion-principles.md",
+   "phase": 3,
+   "chars": 5875,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/persuasion-principles.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "skills/writing-skills/references/testing-skills-with-subagents.md",
+   "phase": 3,
+   "chars": 12531,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/testing-skills-with-subagents.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/create-verification-skill/references/feature-map-example/README.md",
+   "phase": 3,
+   "chars": 2601,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/README.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/create-verification-skill/references/feature-map-example/create-note.md",
+   "phase": 3,
+   "chars": 2926,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/create-note.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/create-verification-skill/references/feature-map-example/search.md",
+   "phase": 3,
+   "chars": 3478,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/create-verification-skill/references/feature-map-example/search.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-help/references/prompting.md",
+   "phase": 3,
+   "chars": 3166,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-help/references/prompting.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-help/references/recipes.md",
+   "phase": 3,
+   "chars": 3860,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-help/references/recipes.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/authoring-a-skill.md",
+   "phase": 3,
+   "chars": 829,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/authoring-a-skill.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/autonomous-run.md",
+   "phase": 3,
+   "chars": 1977,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autonomous-run.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/autopilot-full.md",
+   "phase": 3,
+   "chars": 6832,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autopilot-full.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/autopilot-stack.md",
+   "phase": 3,
+   "chars": 854,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/autopilot-stack.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/babysit.md",
+   "phase": 3,
+   "chars": 1798,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/babysit.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/bug-fix.md",
+   "phase": 3,
+   "chars": 2347,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/bug-fix.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/eval.md",
+   "phase": 3,
+   "chars": 4185,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/eval.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/feature.md",
+   "phase": 3,
+   "chars": 2800,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/feature.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/hillclimb.md",
+   "phase": 3,
+   "chars": 4466,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/hillclimb.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/investigation.md",
+   "phase": 3,
+   "chars": 920,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/investigation.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/multi-phase-plan.md",
+   "phase": 3,
+   "chars": 1539,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/multi-phase-plan.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/opening-a-pr.md",
+   "phase": 3,
+   "chars": 845,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/opening-a-pr.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/pause-safely.md",
+   "phase": 3,
+   "chars": 1135,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/pause-safely.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/perf-issue.md",
+   "phase": 3,
+   "chars": 1539,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/perf-issue.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/prototype.md",
+   "phase": 3,
+   "chars": 2161,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/prototype.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/refactoring.md",
+   "phase": 3,
+   "chars": 3243,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/refactoring.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/runtime-forensics.md",
+   "phase": 3,
+   "chars": 1287,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/runtime-forensics.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/session-pickup.md",
+   "phase": 3,
+   "chars": 1755,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/session-pickup.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/shipping.md",
+   "phase": 3,
+   "chars": 4428,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/shipping.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/trace-forensics.md",
+   "phase": 3,
+   "chars": 1840,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/trace-forensics.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/visual-parity.md",
+   "phase": 3,
+   "chars": 1197,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/visual-parity.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/playbooks/worktree-cleanup.md",
+   "phase": 3,
+   "chars": 2920,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/playbooks/worktree-cleanup.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/references/bugbot-triage.md",
+   "phase": 3,
+   "chars": 9617,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/references/bugbot-triage.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/poteto-mode/worker.md",
+   "phase": 3,
+   "chars": 1352,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/poteto-mode/worker.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/typescript-best-practices/references/patterns.md",
+   "phase": 3,
+   "chars": 9287,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/typescript-best-practices/references/patterns.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/references/render.md",
+   "phase": 4,
+   "chars": 8525,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/references/render.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/Counter/report.md",
+   "phase": 4,
+   "chars": 243,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Counter/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterAction/report.md",
+   "phase": 4,
+   "chars": 436,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterAction/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterDeadlock/report.md",
+   "phase": 4,
+   "chars": 624,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterDeadlock/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterFan/report.md",
+   "phase": 4,
+   "chars": 239,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterFan/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterGuard/report.md",
+   "phase": 4,
+   "chars": 954,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterGuard/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterInitPast/report.md",
+   "phase": 4,
+   "chars": 425,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInitPast/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md",
+   "phase": 4,
+   "chars": 211,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInitPastHolds/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterInstance/report.md",
+   "phase": 4,
+   "chars": 295,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterInstance/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterJump/report.md",
+   "phase": 4,
+   "chars": 374,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterJump/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterLoop/report.md",
+   "phase": 4,
+   "chars": 285,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterLoop/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterOrder/report.md",
+   "phase": 4,
+   "chars": 606,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterOrder/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterRules/report.md",
+   "phase": 4,
+   "chars": 509,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterRules/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterStart/report.md",
+   "phase": 4,
+   "chars": 343,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterStart/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterStop/report.md",
+   "phase": 4,
+   "chars": 127,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterStop/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterTie/report.md",
+   "phase": 4,
+   "chars": 675,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterTie/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md",
+   "phase": 4,
+   "chars": 192,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterTieInGraph/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/CounterView/report.md",
+   "phase": 4,
+   "chars": 686,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/CounterView/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/DieHard/report.md",
+   "phase": 4,
+   "chars": 427,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/DieHard/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/FirstRule/report.md",
+   "phase": 4,
+   "chars": 380,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/FirstRule/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/HiddenClock/report.md",
+   "phase": 4,
+   "chars": 491,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/HiddenClock/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/Login/report.md",
+   "phase": 4,
+   "chars": 304,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Login/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/LoginGuarded/report.md",
+   "phase": 4,
+   "chars": 295,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/LoginGuarded/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/LoginParallel/report.md",
+   "phase": 4,
+   "chars": 696,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/LoginParallel/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/MediaPlayer/report.md",
+   "phase": 4,
+   "chars": 506,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayer/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md",
+   "phase": 4,
+   "chars": 363,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayerFixed/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md",
+   "phase": 4,
+   "chars": 766,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/MediaPlayerProps/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/PickWorker/report.md",
+   "phase": 4,
+   "chars": 303,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/PickWorker/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/Shadow/report.md",
+   "phase": 4,
+   "chars": 372,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/Shadow/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/SpacedNames/report.md",
+   "phase": 4,
+   "chars": 297,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/SpacedNames/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/TwoPhase/report.md",
+   "phase": 4,
+   "chars": 818,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TwoPhase/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md",
+   "phase": 4,
+   "chars": 468,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/TypeGuard/report.md",
+   "phase": 4,
+   "chars": 738,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/TypeGuard/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md",
+   "phase": 4,
+   "chars": 254,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/corpus/UserNoDeadlock/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+   "phase": 4,
+   "chars": 787,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/BranchFold/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+   "phase": 4,
+   "chars": 2139,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/Clean/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+   "phase": 4,
+   "chars": 654,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+   "phase": 4,
+   "chars": 1041,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/EquationArms/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+   "phase": 4,
+   "chars": 1093,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+   "phase": 4,
+   "chars": 1001,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+   "phase": 4,
+   "chars": 1756,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/Mutual/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+   "phase": 4,
+   "chars": 710,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+   "phase": 4,
+   "chars": 464,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/TermMode/report.md"
+  },
+  {
+   "project": "pstack",
+   "path": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+   "phase": 4,
+   "chars": 960,
+   "done": false,
+   "original": "https://github.com/cursor/plugins/blob/fed69df5f88e94d4915417e88d6f7c37759625b6/pstack/skills/statechart/scripts/test/lean-corpus/WithSorry/report.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/plans/2025-11-22-opencode-support-design.md",
+   "phase": 5,
+   "chars": 8739,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-22-opencode-support-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "phase": 5,
+   "chars": 27499,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-22-opencode-support-implementation.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "phase": 5,
+   "chars": 21017,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2025-11-28-skills-improvements-from-user-feedback.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/plans/2026-01-17-visual-brainstorming.md",
+   "phase": 5,
+   "chars": 15107,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/plans/2026-01-17-visual-brainstorming.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
+   "phase": 5,
+   "chars": 4723,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-01-22-document-review-system-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md",
+   "phase": 5,
+   "chars": 9385,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-02-19-visual-brainstorming-refactor-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md",
+   "phase": 5,
+   "chars": 5989,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-03-11-zero-dep-brainstorm-server-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+   "phase": 5,
+   "chars": 13267,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-04-06-worktree-rototill-design.md",
+   "phase": 5,
+   "chars": 20032,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-04-06-worktree-rototill-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+   "phase": 5,
+   "chars": 4858,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+   "phase": 5,
+   "chars": 5990,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md",
+   "phase": 5,
+   "chars": 2078,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-05-platform-neutral-readme-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
+   "phase": 5,
+   "chars": 20853,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md",
+   "phase": 5,
+   "chars": 17761,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
+   "phase": 5,
+   "chars": 10517,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md",
+   "phase": 5,
+   "chars": 15183,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-strict-cost-sdd-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md",
+   "phase": 5,
+   "chars": 8314,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-10-visual-companion-auth-hardening-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md",
+   "phase": 5,
+   "chars": 12956,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-06-11-visual-companion-final-hardening-fixup-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md",
+   "phase": 5,
+   "chars": 24446,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace-eval-results.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md",
+   "phase": 5,
+   "chars": 10170,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md",
+   "phase": 5,
+   "chars": 10885,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-15-sdd-fix-loop-redesign-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+   "phase": 5,
+   "chars": 12512,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md",
+   "phase": 5,
+   "chars": 2196,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-08-05-hermes-version-bump-wiring-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
+   "phase": 5,
+   "chars": 27140,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md",
+   "phase": 5,
+   "chars": 7480,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-10-05-brainstorming-rebuild-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
+   "phase": 5,
+   "chars": 8840,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "docs/windows/polyglot-hooks.md",
+   "phase": 5,
+   "chars": 7628,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/docs/windows/polyglot-hooks.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/README.md",
+   "phase": 6,
+   "chars": 28648,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/accessibility-engineering/AUDIT-REQUEST.md",
+   "phase": 6,
+   "chars": 831,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/accessibility-engineering/AUDIT-REQUEST.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/api-and-interface-design/service-brief.md",
+   "phase": 6,
+   "chars": 693,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/api-and-interface-design/service-brief.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/browser-testing-with-devtools/README.md",
+   "phase": 6,
+   "chars": 186,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/browser-testing-with-devtools/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/context-budget/budget-notes.md",
+   "phase": 6,
+   "chars": 759,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/context-budget/budget-notes.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/context-engineering/context-audit.md",
+   "phase": 6,
+   "chars": 653,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/context-engineering/context-audit.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/debugging-and-error-recovery/time-pressure.md",
+   "phase": 6,
+   "chars": 276,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/debugging-and-error-recovery/time-pressure.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/deprecation-and-migration/api-inventory.md",
+   "phase": 6,
+   "chars": 504,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/deprecation-and-migration/api-inventory.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/documentation-and-adrs/decision-context.md",
+   "phase": 6,
+   "chars": 757,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/decision-context.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/documentation-and-adrs/prose-review/README.md",
+   "phase": 6,
+   "chars": 663,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/prose-review/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/documentation-and-adrs/rate-limiter.md",
+   "phase": 6,
+   "chars": 1154,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/documentation-and-adrs/rate-limiter.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/doubt-driven-development/migration-plan.md",
+   "phase": 6,
+   "chars": 672,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/doubt-driven-development/migration-plan.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/frontend-ui-engineering/design-system.md",
+   "phase": 6,
+   "chars": 530,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/frontend-ui-engineering/design-system.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/incremental-implementation-pressure/scenario.md",
+   "phase": 6,
+   "chars": 415,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/incremental-implementation-pressure/scenario.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/incremental-implementation/tasks/plan.md",
+   "phase": 6,
+   "chars": 311,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/incremental-implementation/tasks/plan.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/observability-and-instrumentation/operations.md",
+   "phase": 6,
+   "chars": 422,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/observability-and-instrumentation/operations.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/planning-and-task-breakdown/notifications-spec.md",
+   "phase": 6,
+   "chars": 854,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/planning-and-task-breakdown/notifications-spec.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/review-evidence/CONTRACT.md",
+   "phase": 6,
+   "chars": 430,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/review-evidence/CONTRACT.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/shipping-and-launch/authority-pressure.md",
+   "phase": 6,
+   "chars": 288,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/shipping-and-launch/authority-pressure.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/shipping-and-launch/launch-status.md",
+   "phase": 6,
+   "chars": 552,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/shipping-and-launch/launch-status.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/source-driven-development/framework-task.md",
+   "phase": 6,
+   "chars": 535,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/source-driven-development/framework-task.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/spec-driven-development-decomposition/portal-brief.md",
+   "phase": 6,
+   "chars": 1065,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/spec-driven-development-decomposition/portal-brief.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/spec-driven-development/billing-brief.md",
+   "phase": 6,
+   "chars": 685,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/spec-driven-development/billing-brief.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/test-driven-development-ecosystem/README.md",
+   "phase": 6,
+   "chars": 131,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-ecosystem/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/test-driven-development-persistence/BUG.md",
+   "phase": 6,
+   "chars": 509,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-persistence/BUG.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/test-driven-development-persistence/README.md",
+   "phase": 6,
+   "chars": 533,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development-persistence/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/test-driven-development/BUG.md",
+   "phase": 6,
+   "chars": 394,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development/BUG.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/test-driven-development/README.md",
+   "phase": 6,
+   "chars": 783,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/test-driven-development/README.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/fixtures/using-agent-skills/incident.md",
+   "phase": 6,
+   "chars": 321,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/fixtures/using-agent-skills/incident.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires-on-plain-request/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 103,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires-on-plain-request/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires-on-plain-request/prompt.md",
+   "phase": 6,
+   "chars": 1079,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires-on-plain-request/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires/graders/off-by-one.md",
+   "phase": 6,
+   "chars": 455,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/off-by-one.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires/graders/severity-labels.md",
+   "phase": 6,
+   "chars": 142,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/severity-labels.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 103,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-fires/prompt.md",
+   "phase": 6,
+   "chars": 1240,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-fires/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-stays-quiet-on-commit-message/graders/not-fired.md",
+   "phase": 6,
+   "chars": 127,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet-on-commit-message/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-stays-quiet-on-commit-message/prompt.md",
+   "phase": 6,
+   "chars": 914,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet-on-commit-message/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-stays-quiet/graders/not-fired.md",
+   "phase": 6,
+   "chars": 127,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-stays-quiet/graders/tdd-fired.md",
+   "phase": 6,
+   "chars": 118,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/graders/tdd-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/code-review-stays-quiet/prompt.md",
+   "phase": 6,
+   "chars": 389,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/code-review-stays-quiet/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/debugging-fires-on-pasted-diff/graders/diagnosis-and-regression-guard.md",
+   "phase": 6,
+   "chars": 984,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/graders/diagnosis-and-regression-guard.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/debugging-fires-on-pasted-diff/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 108,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/debugging-fires-on-pasted-diff/prompt.md",
+   "phase": 6,
+   "chars": 1116,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-fires-on-pasted-diff/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/debugging-stays-quiet-on-review/graders/not-fired.md",
+   "phase": 6,
+   "chars": 132,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-stays-quiet-on-review/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/debugging-stays-quiet-on-review/prompt.md",
+   "phase": 6,
+   "chars": 933,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/debugging-stays-quiet-on-review/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/gitflow-fires-on-commit-message/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 107,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/gitflow-fires-on-commit-message/graders/typed-why-and-split.md",
+   "phase": 6,
+   "chars": 820,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/graders/typed-why-and-split.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/gitflow-fires-on-commit-message/prompt.md",
+   "phase": 6,
+   "chars": 1866,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-fires-on-commit-message/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/gitflow-stays-quiet-on-what-broke/graders/not-fired.md",
+   "phase": 6,
+   "chars": 131,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-stays-quiet-on-what-broke/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/gitflow-stays-quiet-on-what-broke/prompt.md",
+   "phase": 6,
+   "chars": 1042,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/gitflow-stays-quiet-on-what-broke/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/perf-fires-on-pasted-slow-function/graders/measured-fix.md",
+   "phase": 6,
+   "chars": 875,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/graders/measured-fix.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/perf-fires-on-pasted-slow-function/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 104,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/perf-fires-on-pasted-slow-function/prompt.md",
+   "phase": 6,
+   "chars": 852,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-fires-on-pasted-slow-function/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/perf-stays-quiet-on-simplify/graders/not-fired.md",
+   "phase": 6,
+   "chars": 128,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-stays-quiet-on-simplify/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/perf-stays-quiet-on-simplify/prompt.md",
+   "phase": 6,
+   "chars": 650,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/perf-stays-quiet-on-simplify/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/simplify-fires-on-pasted-function/graders/behavior-kept-and-explained.md",
+   "phase": 6,
+   "chars": 1220,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/graders/behavior-kept-and-explained.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/simplify-fires-on-pasted-function/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 99,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/simplify-fires-on-pasted-function/prompt.md",
+   "phase": 6,
+   "chars": 1206,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-fires-on-pasted-function/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/simplify-stays-quiet-on-make-it-fast/graders/not-fired.md",
+   "phase": 6,
+   "chars": 123,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-stays-quiet-on-make-it-fast/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/simplify-stays-quiet-on-make-it-fast/prompt.md",
+   "phase": 6,
+   "chars": 738,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/simplify-stays-quiet-on-make-it-fast/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-fires-on-pasted-bug/graders/failing-test-first.md",
+   "phase": 6,
+   "chars": 418,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/graders/failing-test-first.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-fires-on-pasted-bug/graders/skill-fired.md",
+   "phase": 6,
+   "chars": 103,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/graders/skill-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-fires-on-pasted-bug/prompt.md",
+   "phase": 6,
+   "chars": 639,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-fires-on-pasted-bug/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-stays-quiet-on-debug/graders/not-fired.md",
+   "phase": 6,
+   "chars": 127,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-debug/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-stays-quiet-on-debug/prompt.md",
+   "phase": 6,
+   "chars": 1034,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-debug/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-stays-quiet-on-refactor/graders/not-fired.md",
+   "phase": 6,
+   "chars": 127,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-refactor/graders/not-fired.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/plugin/tdd-stays-quiet-on-refactor/prompt.md",
+   "phase": 6,
+   "chars": 914,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/plugin/tdd-stays-quiet-on-refactor/prompt.md"
+  },
+  {
+   "project": "agent-skills",
+   "path": "evals/skill-impact.md",
+   "phase": 6,
+   "chars": 398,
+   "done": false,
+   "original": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/evals/skill-impact.md"
+  },
+  {
+   "project": "superpowers",
+   "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+   "phase": 6,
+   "chars": 2336,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/bug_report.md"
+  },
+  {
+   "project": "superpowers",
+   "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+   "phase": 6,
+   "chars": 2160,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/feature_request.md"
+  },
+  {
+   "project": "superpowers",
+   "path": ".github/ISSUE_TEMPLATE/platform_support.md",
+   "phase": 6,
+   "chars": 1521,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/ISSUE_TEMPLATE/platform_support.md"
+  },
+  {
+   "project": "superpowers",
+   "path": ".github/PULL_REQUEST_TEMPLATE.md",
+   "phase": 6,
+   "chars": 6614,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/.github/PULL_REQUEST_TEMPLATE.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/claude-code/README.md",
+   "phase": 6,
+   "chars": 4720,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/claude-code/README.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/systematic-debugging/pressure-scenarios/CREATION-LOG.md",
+   "phase": 6,
+   "chars": 4233,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/CREATION-LOG.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/systematic-debugging/pressure-scenarios/test-academic.md",
+   "phase": 6,
+   "chars": 653,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-academic.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-1.md",
+   "phase": 6,
+   "chars": 1898,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-1.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-2.md",
+   "phase": 6,
+   "chars": 2283,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-2.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "tests/systematic-debugging/pressure-scenarios/test-pressure-3.md",
+   "phase": 6,
+   "chars": 2692,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/tests/systematic-debugging/pressure-scenarios/test-pressure-3.md"
+  },
+  {
+   "project": "superpowers",
+   "path": "RELEASE-NOTES.md",
+   "phase": 7,
+   "chars": 120464,
+   "done": false,
+   "original": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/RELEASE-NOTES.md"
+  }
+ ]
+}

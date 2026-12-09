@@ -1,0 +1,7 @@
+# 개인 메모 (공개하지 않음)
+CLAUDE-HANDOFF.md
+# 로컬 경로가 들어 있는 번역 작업 목록
+.sources/batches/
+# 로컬 설정
+.claude/settings.local.json
+.DS_Store
