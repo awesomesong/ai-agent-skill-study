@@ -13,6 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from translation_plan import PHASES, PROJECTS, ROOT, scan, write_plan  # noqa: E402
 
 OUT = os.path.join(ROOT, "ko.html")
+# 번역본과 따로 두는 쉬운 설명. 문서 id와 같은 경로의 .md가 있으면 번역 위에 붙입니다.
+EASY = os.path.join(ROOT, "notes", "easy")
 
 
 def frontmatter(text):
@@ -68,6 +70,8 @@ def main():
             continue
         text = open(f["dest"], encoding="utf-8").read()
         meta, body = frontmatter(text)
+        easy_path = os.path.join(EASY, f["project"], f["path"])
+        easy = open(easy_path, encoding="utf-8").read() if os.path.exists(easy_path) else ""
         docs.append({
             "id": f"{f['project']}/{f['path']}",
             "project": f["project"],
@@ -79,6 +83,8 @@ def main():
             "md": os.path.relpath(f["dest"], ROOT),
             "original": f["original"],
             "body": body,
+            "easy": easy,
+            "easyMd": os.path.relpath(easy_path, ROOT) if easy else "",
             "anchors": github_anchors(open(f["source"], encoding="utf-8").read()),
         })
     data = {
@@ -155,6 +161,10 @@ TEMPLATE = r"""<!DOCTYPE html>
   .doc img { max-width: 100%; }
   .doc input[type=checkbox] { margin-right: .4rem; }
   .empty { color: var(--muted); }
+  .easy { border: 1px solid #e3c9a0; background: #fdf6ea; border-radius: .9rem; padding: .2rem 1.2rem .6rem; margin-bottom: 1.6rem; }
+  .easy > summary { cursor: pointer; font-weight: 700; padding: .7rem 0 .5rem; }
+  .easy > summary small { font-weight: 400; color: var(--muted); margin-left: .4rem; }
+  .easy .doc h3 { margin-top: 1.3rem; }
   @media (max-width: 52rem) {
     .shell { grid-template-columns: 1fr; }
     aside { position: static; height: auto; max-height: 50vh; border-right: 0; border-bottom: 1px solid var(--line); }
@@ -385,9 +395,12 @@ function show() {
     view.innerHTML = `<div class="meta"><div class="proj">${esc(d.projectName)} · ${d.phase}단계 ${esc(ph.title)} · <code>${esc(d.path)}</code></div><h1>${esc(d.title)}</h1>` +
       (d.description ? `<p>${inline(d.description)}</p>` : '') +
       `<div class="links"><a href="${esc(d.original)}" target="_blank" rel="noopener">영어 원문 (GitHub)</a><a href="${esc(d.md)}">번역 Markdown 파일</a><a href="index.html#translation">가이드의 번역 진행표</a></div></div>` +
-      `<div class="doc">${(headingNo = 0, render(d.body))}</div>`;
+      (d.easy ? `<details class="easy" open><summary>쉽게 풀어 보기 <small>학습용 설명 · <a href="${esc(d.easyMd)}">Markdown</a></small></summary><div class="doc">${render(d.easy)}</div></details>` : '') +
+      `<div class="doc main-doc">${(headingNo = 0, render(d.body))}</div>`;
+    // 쉬운 설명의 제목은 원문 목차 앵커와 짝이 아니므로 앵커 표시를 지웁니다.
+    view.querySelectorAll('.easy [data-kslug]').forEach(h => { h.removeAttribute('data-slug'); h.removeAttribute('data-kslug'); });
     // 제목 수가 원문과 다르면 순서로 맞춘 앵커를 믿을 수 없으므로 지웁니다.
-    if (headingNo !== d.anchors.length) view.querySelectorAll('.doc [data-slug]').forEach(h => h.removeAttribute('data-slug'));
+    if (headingNo !== d.anchors.length) view.querySelectorAll('.main-doc [data-slug]').forEach(h => h.removeAttribute('data-slug'));
   }
   buildNav();
   const a = nav.querySelector('[aria-current]');
@@ -399,7 +412,7 @@ document.getElementById('view').addEventListener('click', e => {
   const a = e.target.closest('a[data-anchor]');
   if (!a) return;
   e.preventDefault();
-  const hs = [...document.querySelectorAll('.doc [data-kslug]')];
+  const hs = [...document.querySelectorAll('.main-doc [data-kslug]')];
   const h = hs.find(x => x.dataset.slug === a.dataset.anchor) || hs.find(x => x.dataset.kslug === a.dataset.anchor);
   if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
