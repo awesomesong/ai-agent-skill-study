@@ -79,6 +79,9 @@ def main():
             "phase": f["phase"],
             "title": title_of(meta, body, f["path"]),
             "description": meta.get("description", ""),
+            "meta": list(meta.items()),
+            "lines": text.count("\n") + (0 if text.endswith("\n") else 1),
+            "size": len(text.encode("utf-8")),
             "path": f["path"],
             "md": os.path.relpath(f["dest"], ROOT),
             "original": f["original"],
@@ -104,88 +107,123 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>에이전트 스킬 문서 한글 번역</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root {
     color-scheme: light;
-    --paper: #f8f7f3; --surface: #fff; --ink: #1c2c27; --muted: #52625a;
-    --line: #d9e0d9; --accent: #12644f; --focus: #9c4916; --code: #f0f4f0;
-    font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-    line-height: 1.75;
+    --bg: #fff; --subtle: #f9fafb; --fill: #f2f4f6; --ink: #191f28; --text: #333d4b; --muted: #6b7684;
+    --line: #e5e8eb; --accent: #1b64da; --accent-soft: #e8f3ff; --focus: #1b64da; --folder: #5b9be6;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased;
   }
   *, *::before, *::after { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink); }
-  a { color: var(--accent); text-underline-offset: .2em; }
-  :where(a, button, input, select, summary):focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-  .shell { display: grid; grid-template-columns: 21rem minmax(0, 1fr); min-height: 100vh; }
-  aside { position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--line);
-          background: #eef4ef; padding: 1.1rem .9rem 2rem; }
-  .home { display: inline-block; font-size: .85rem; margin-bottom: .6rem; }
-  aside h1 { font-size: 1.15rem; margin: 0 0 .7rem; letter-spacing: -.02em; }
-  aside h1 a { color: inherit; text-decoration: none; }
-  .filters { display: grid; gap: .45rem; }
-  #q, #proj { width: 100%; padding: .45rem .6rem; border: 1px solid #bcd0c3; border-radius: .5rem; font: inherit; font-size: .88rem; background: #fff; }
-  .phase { margin-top: .8rem; }
-  .phase > summary { cursor: pointer; font-weight: 700; font-size: .88rem; padding: .25rem .2rem; }
-  .phase > summary small { font-weight: 400; color: var(--muted); }
-  .phase h3 { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: .5rem 0 .15rem .3rem; }
-  .phase ul { list-style: none; margin: 0; padding: 0; }
-  .phase a { display: block; padding: .18rem .5rem; border-radius: .35rem; text-decoration: none; color: var(--ink);
-             font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .76rem; overflow-wrap: anywhere; }
-  .phase a:hover { background: #dcebe0; }
-  .phase a[aria-current="page"] { background: var(--accent); color: #fff; }
-  .phase a.todo { color: #8a958f; }
-  main { min-width: 0; padding: 2rem clamp(1rem, 4vw, 3.5rem) 5rem; }
-  article { max-width: 54rem; }
-  .meta { border: 1px solid #bcd9ca; background: #e6f2e9; border-radius: .9rem; padding: 1rem 1.2rem; margin-bottom: 1.6rem; }
-  .meta .proj { font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
-  .meta h1 { font-size: 1.5rem; margin: .1rem 0 .4rem; overflow-wrap: anywhere; letter-spacing: -.02em; }
-  .meta p { margin: 0 0 .6rem; }
-  .meta .links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .85rem; }
-  .progress { width: 100%; border-collapse: collapse; font-size: .9rem; background: var(--surface); }
-  .progress th, .progress td { border: 1px solid var(--line); padding: .5rem .65rem; text-align: left; vertical-align: top; }
-  .progress th { background: #edf3ee; }
-  .bar { height: .45rem; background: #dfe7e1; border-radius: 1rem; overflow: hidden; min-width: 5rem; margin-top: .3rem; }
-  .bar span { display: block; height: 100%; background: var(--accent); }
-  .doc h1, .doc h2, .doc h3, .doc h4 { line-height: 1.3; letter-spacing: -.02em; }
-  .doc h1 { font-size: 1.8rem; } .doc h2 { font-size: 1.4rem; margin-top: 2.2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
-  .doc h3 { font-size: 1.15rem; margin-top: 1.7rem; } .doc h4 { font-size: 1rem; }
-  .doc code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .86em; background: var(--code); padding: .08em .35em; border-radius: .3em; }
-  .doc pre { background: #1f2a26; color: #e6efe9; padding: .9rem 1rem; border-radius: .6rem; overflow-x: auto; line-height: 1.55; }
-  .doc pre code { background: none; padding: 0; color: inherit; font-size: .82rem; }
-  .doc blockquote { margin: 1rem 0; padding: .4rem 1rem; border-left: 4px solid #9cc5b0; background: #f1f7f2; color: #34483f; }
-  .doc table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; display: block; overflow-x: auto; }
-  .doc th, .doc td { border: 1px solid var(--line); padding: .45rem .6rem; vertical-align: top; text-align: left; }
-  .doc th { background: #edf3ee; }
-  .doc li + li { margin-top: .25rem; }
-  .doc hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+  body { margin: 0; background: var(--bg); color: var(--text); word-break: keep-all; overflow-wrap: break-word; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: .2em; }
+  :where(a, button, input, select, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: .25rem; }
+  .shell { display: grid; grid-template-columns: 20rem minmax(0, 1fr); min-height: 100vh; }
+
+  /* 왼쪽: 저장소 파일 트리 */
+  .files { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; border-right: 1px solid var(--line); }
+  .files-head { display: grid; gap: .5rem; padding: 1rem 1rem .85rem; border-bottom: 1px solid var(--line); }
+  .files-title { display: flex; align-items: baseline; justify-content: space-between; }
+  .files-title strong { font-size: 1rem; color: var(--ink); }
+  .home { font-size: .8rem; color: var(--muted); }
+  #q, #proj { width: 100%; padding: .45rem .7rem; border: 1px solid var(--line); border-radius: .5rem; font: inherit; font-size: .875rem; background: var(--bg); color: var(--ink); }
+  #proj { font-weight: 600; }
+  #q:focus, #proj:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  #nav { flex: 1; overflow-y: auto; padding: .5rem .5rem 2rem; }
+  .tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+  .tree summary, .tree a { position: relative; display: flex; align-items: center; gap: .45rem; min-height: 2rem; padding-right: .5rem;
+    border-radius: .375rem; color: var(--text); font-size: .875rem; line-height: 1.3; cursor: pointer; }
+  .tree summary { list-style: none; padding-left: calc(var(--d) * 1rem + .35rem); }
+  .tree summary::-webkit-details-marker { display: none; }
+  .tree summary::before { content: ""; flex: none; width: .4rem; height: .4rem; margin: 0 .2rem 0 .1rem;
+    border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); transform: rotate(-45deg); transition: transform .12s; }
+  .tree details[open] > summary::before { transform: rotate(45deg) translate(-2px, -1px); }
+  .tree a { padding-left: calc(var(--d) * 1rem + 1.6rem); }
+  .tree summary:hover, .tree a:hover { background: var(--fill); text-decoration: none; }
+  .tree span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ico { flex: none; width: 1rem; height: 1rem; }
+  .tree summary .ico { fill: var(--folder); }
+  .tree a .ico { color: var(--muted); }
+  .tree a[aria-current="page"] { background: var(--fill); color: var(--ink); font-weight: 600; }
+  .tree a[aria-current="page"]::before { content: ""; position: absolute; left: -.4rem; top: .4rem; bottom: .4rem; width: 3px; border-radius: 2px; background: var(--accent); }
+  .empty { color: var(--muted); font-size: .875rem; padding: .5rem; }
+
+  /* 오른쪽: 경로, 파일 상자, 본문 */
+  main { min-width: 0; padding: 1.25rem clamp(1rem, 3vw, 2.25rem) 5rem; }
+  article { max-width: 64rem; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; margin: 0 0 1rem; font-size: 1.1rem; line-height: 1.5; }
+  .crumbs .sep { color: var(--muted); }
+  .crumbs .dir { color: var(--accent); font-weight: 500; }
+  .crumbs strong { color: var(--ink); font-weight: 600; }
+  .copy { display: inline-flex; align-items: center; margin-left: .25rem; padding: .3rem; border: 0; border-radius: .375rem; background: none; color: var(--muted); cursor: pointer; }
+  .copy:hover { background: var(--fill); color: var(--ink); }
+  .copy .ico { width: 1rem; height: 1rem; }
+  .file { border: 1px solid var(--line); border-radius: .75rem; overflow: hidden; }
+  .file-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .6rem .75rem; background: var(--subtle); border-bottom: 1px solid var(--line); }
+  .tabs { display: flex; padding: 2px; border-radius: .5rem; background: var(--fill); }
+  .tab { padding: .25rem .85rem; border-radius: .4rem; font-size: .85rem; font-weight: 600; color: var(--muted); }
+  .tab:hover { color: var(--ink); text-decoration: none; }
+  .tab.on { background: var(--bg); color: var(--ink); box-shadow: 0 0 0 1px var(--line); }
+  .file-info { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+  .file-title { font-weight: 600; color: var(--ink); font-size: .9rem; }
+  .phase-tag { margin-left: auto; font-size: .8rem; color: var(--muted); }
+  .file-body { padding: 2rem clamp(1rem, 4vw, 2.75rem) 2.5rem; }
+
+  .doc { font-size: 1.0625rem; }
+  .doc > :first-child { margin-top: 0; }
+  .doc h1, .doc h2, .doc h3, .doc h4 { color: var(--ink); line-height: 1.4; letter-spacing: -.02em; }
+  .doc h1 { font-size: 2rem; margin: 2rem 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
+  .doc h2 { font-size: 1.5rem; margin: 2.5rem 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
+  .doc h3 { font-size: 1.2rem; margin-top: 2rem; } .doc h4 { font-size: 1rem; }
+  .doc strong { color: var(--ink); font-weight: 650; }
+  .doc code { font-family: var(--mono); font-size: .86em; background: var(--fill); color: var(--ink); padding: .15em .4em; border-radius: .375rem; }
+  .doc pre { background: var(--subtle); border: 1px solid var(--line); padding: 1rem 1.25rem; border-radius: .75rem; overflow-x: auto; line-height: 1.6; }
+  .doc pre code { background: none; padding: 0; color: var(--ink); font-size: .84rem; }
+  .doc blockquote { margin: 1.25rem 0; padding: .25rem 1rem; border-left: 3px solid var(--line); color: var(--muted); }
+  .doc table { border-collapse: collapse; width: 100%; margin: 1.25rem 0; font-size: .9rem; line-height: 1.6; display: block; overflow-x: auto; }
+  .doc th, .doc td { border: 1px solid var(--line); padding: .55rem .75rem; vertical-align: top; text-align: left; }
+  .doc th { background: var(--subtle); font-weight: 600; color: var(--ink); }
+  /* SKILL.md 머리말: GitHub처럼 키·값 표로 */
+  .doc table.fm { display: table; margin: 0 0 2rem; font-size: .95rem; }
+  .doc .fm th { width: 1%; white-space: nowrap; text-align: center; vertical-align: middle; background: var(--bg); padding: .7rem 1.25rem; }
+  .doc .fm td { padding: .7rem 1rem; }
+  .doc li + li { margin-top: .35rem; }
+  .doc hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
   .doc img { max-width: 100%; }
   .doc input[type=checkbox] { margin-right: .4rem; }
-  .empty { color: var(--muted); }
-  .easy { border: 1px solid #e3c9a0; background: #fdf6ea; border-radius: .9rem; padding: .2rem 1.2rem .6rem; margin-bottom: 1.6rem; }
-  .easy > summary { cursor: pointer; font-weight: 700; padding: .7rem 0 .5rem; }
+  .bar { height: .375rem; background: var(--line); border-radius: 1rem; overflow: hidden; min-width: 5rem; margin-top: .4rem; }
+  .bar span { display: block; height: 100%; background: var(--accent); }
+  /* 학습용 설명: 파일 상자 위에 따로 둡니다 */
+  .easy { background: var(--subtle); border: 1px solid var(--line); border-radius: .75rem; padding: .25rem 1.5rem 1rem; margin-bottom: 1rem; }
+  .easy > summary { cursor: pointer; font-weight: 600; color: var(--ink); padding: .9rem 0 .5rem; }
   .easy > summary small { font-weight: 400; color: var(--muted); margin-left: .4rem; }
-  .easy .doc h3 { margin-top: 1.3rem; }
-  @media (max-width: 52rem) {
+  .easy .doc { font-size: 1rem; }
+  .easy .doc h3 { margin-top: 1.5rem; }
+  @media (max-width: 56rem) {
     .shell { grid-template-columns: 1fr; }
-    aside { position: static; height: auto; max-height: 50vh; border-right: 0; border-bottom: 1px solid var(--line); }
+    .files { position: static; height: auto; max-height: 45vh; border-right: 0; border-bottom: 1px solid var(--line); }
+    .phase-tag { margin-left: 0; }
   }
 </style>
 </head>
 <body>
 <div class="shell">
-  <aside>
-    <a class="home" href="index.html#translation">← 가이드로 돌아가기</a>
-    <h1><a href="#">에이전트 스킬 문서 한글 번역</a></h1>
-    <div class="filters">
-      <input id="q" type="search" placeholder="제목·경로·설명 검색" aria-label="문서 검색">
+  <aside class="files">
+    <div class="files-head">
+      <div class="files-title"><strong>파일</strong><a class="home" href="index.html">← 가이드로 돌아가기</a></div>
       <select id="proj" aria-label="프로젝트">
         <option value="">모든 프로젝트</option>
         <option value="agent-skills">Agent Skills</option>
         <option value="superpowers">Superpowers</option>
         <option value="pstack">pstack</option>
       </select>
+      <input id="q" type="search" placeholder="파일 찾기 (제목·경로·설명)" aria-label="문서 검색">
     </div>
-    <nav id="nav" aria-label="번역 문서 목록"></nav>
+    <nav id="nav" aria-label="번역 문서 파일 트리"></nav>
   </aside>
   <main id="main"><article id="view"></article></main>
 </div>
@@ -343,42 +381,95 @@ function renderList(lines, base) {
 const nav = document.getElementById('nav');
 const q = document.getElementById('q');
 const proj = document.getElementById('proj');
-const openPhases = new Set();
+const PROJECT_ORDER = Object.keys(DATA.bases);
+// 처음에는 프로젝트 폴더만 펼칩니다.
+const openDirs = new Set(PROJECT_ORDER);
+const ICON_DIR = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.25c0-.55.45-1 1-1h3.7l1.5 1.5h5.8c.55 0 1 .45 1 1v7.5c0 .55-.45 1-1 1h-11c-.55 0-1-.45-1-1z"/></svg>';
+const ICON_FILE = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><path d="M3.5 1.75h5.75l3.25 3.25v9.25h-9z"/><path d="M9.25 1.75V5h3.25"/></svg>';
+const ICON_COPY = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="5.25" y="5.25" width="8.5" height="8.5" rx="1.25"/><path d="M10.75 5.25V3.5c0-.7-.55-1.25-1.25-1.25H3.5c-.7 0-1.25.55-1.25 1.25v6c0 .7.55 1.25 1.25 1.25h1.75"/></svg>';
+
+function dirsOf(d) {
+  const parts = [d.project, ...d.path.split('/')];
+  parts.pop();
+  return parts;
+}
+
+function makeTree(docs) {
+  const root = { dirs: new Map(), files: [] };
+  for (const d of docs) {
+    let node = root, key = '';
+    for (const part of dirsOf(d)) {
+      key += (key ? '/' : '') + part;
+      if (!node.dirs.has(part)) node.dirs.set(part, { key, dirs: new Map(), files: [] });
+      node = node.dirs.get(part);
+    }
+    node.files.push(d);
+  }
+  return root;
+}
+
+// GitHub처럼 폴더를 먼저, 그 안에서는 이름순으로 보여 줍니다.
+function renderTree(node, depth, filtering, cur) {
+  const dirs = [...node.dirs.entries()].sort((a, b) =>
+    depth === 0 ? PROJECT_ORDER.indexOf(a[0]) - PROJECT_ORDER.indexOf(b[0]) : a[0].localeCompare(b[0]));
+  let h = '';
+  for (const [name, child] of dirs) {
+    const open = filtering || openDirs.has(child.key) ? ' open' : '';
+    h += `<li><details class="dir" data-key="${esc(child.key)}"${open}><summary style="--d:${depth}">${ICON_DIR}<span>${esc(name)}</span></summary>` +
+      `<ul>${renderTree(child, depth + 1, filtering, cur)}</ul></details></li>`;
+  }
+  const files = node.files.slice().sort((a, b) => a.path.localeCompare(b.path));
+  for (const d of files) {
+    h += `<li><a href="#${esc(d.id)}" style="--d:${depth}" title="${esc(d.title)}"${d.id === cur ? ' aria-current="page"' : ''}>` +
+      `${ICON_FILE}<span>${esc(d.path.split('/').pop())}</span></a></li>`;
+  }
+  return h;
+}
 
 function buildNav() {
   const f = q.value.trim().toLowerCase();
   const p = proj.value;
   const cur = decodeURIComponent(location.hash.slice(1));
   const curDoc = byId.get(cur);
-  if (curDoc) openPhases.add(curDoc.phase);
-  let html = '';
-  for (const ph of DATA.phases) {
-    const ds = DOCS.filter(d => d.phase === ph.phase && (!p || d.project === p) &&
-      (!f || (d.title + ' ' + d.description + ' ' + d.path).toLowerCase().includes(f)));
-    if (!ds.length) continue;
-    const open = f || openPhases.has(ph.phase) ? ' open' : '';
-    html += `<details class="phase" data-phase="${ph.phase}"${open}><summary>${ph.phase}단계 · ${esc(ph.title)} <small>${ph.done}/${ph.total}</small></summary>`;
-    for (const pid of Object.keys(DATA.bases)) {
-      const pd = ds.filter(d => d.project === pid);
-      if (!pd.length) continue;
-      html += `<h3>${esc(pd[0].projectName)}</h3><ul>` + pd.map(d =>
-        `<li><a href="#${esc(d.id)}" title="${esc(d.title)}"${d.id === cur ? ' aria-current="page"' : ''}>${esc(d.path)}</a></li>`).join('') + '</ul>';
-    }
-    html += '</details>';
+  if (curDoc) {
+    let key = '';
+    for (const part of dirsOf(curDoc)) { key += (key ? '/' : '') + part; openDirs.add(key); }
   }
-  nav.innerHTML = html || '<p class="empty">검색 결과가 없습니다.</p>';
-  nav.querySelectorAll('details.phase').forEach(el => el.addEventListener('toggle', () => {
-    const n = +el.dataset.phase; el.open ? openPhases.add(n) : openPhases.delete(n);
+  const ds = DOCS.filter(d => (!p || d.project === p) &&
+    (!f || (d.title + ' ' + d.description + ' ' + d.path).toLowerCase().includes(f)));
+  nav.innerHTML = ds.length ? '<ul class="tree">' + renderTree(makeTree(ds), 0, !!f, cur) + '</ul>'
+    : '<p class="empty">검색 결과가 없습니다.</p>';
+  // 검색 중에 자동으로 펼친 폴더는 기억하지 않습니다.
+  if (!f) nav.querySelectorAll('details.dir').forEach(el => el.addEventListener('toggle', () => {
+    el.open ? openDirs.add(el.dataset.key) : openDirs.delete(el.dataset.key);
   }));
+}
+
+function crumbs(parts, last) {
+  return '<nav class="crumbs" aria-label="파일 경로"><a class="dir" href="#">번역 문서</a>' +
+    parts.map(x => `<span class="sep">/</span><span class="dir">${esc(x)}</span>`).join('') +
+    (last ? `<span class="sep">/</span><strong>${esc(last)}</strong>` : '');
+}
+
+function fileSize(n) {
+  return n < 1024 ? n + ' Bytes' : (n / 1024).toFixed(2) + ' KB';
 }
 
 function overview() {
   const total = DATA.phases.reduce((a, p) => a + p.total, 0);
   const done = DATA.phases.reduce((a, p) => a + p.done, 0);
-  return `<div class="meta"><h1>에이전트 스킬 문서 한글 번역</h1><p>Agent Skills, Superpowers, pstack의 Markdown ${total}개를 학습에 중요한 순서대로 단계를 나눠 번역합니다. 현재 <strong>${done}개</strong>를 번역했습니다. 왼쪽 목록에서 문서를 고르세요.</p></div>` +
-    '<table class="progress"><thead><tr><th>단계</th><th>내용</th><th>진행</th></tr></thead><tbody>' +
+  return crumbs([], '') + '</nav>' +
+    `<div class="file"><div class="file-head"><span class="file-title">README</span><span class="file-info">문서 ${done}/${total}개</span></div>` +
+    `<div class="file-body doc"><h1>에이전트 스킬 문서 한글 번역</h1><p>Agent Skills, Superpowers, pstack의 Markdown ${total}개를 학습에 중요한 순서대로 단계를 나눠 번역합니다. 현재 <strong>${done}개</strong>를 번역했습니다. 왼쪽 파일 트리에서 문서를 고르세요.</p>` +
+    '<table><thead><tr><th>단계</th><th>내용</th><th>진행</th></tr></thead><tbody>' +
     DATA.phases.map(p => `<tr><td><strong>${p.phase}단계</strong><br>${esc(p.title)}</td><td>${esc(p.description)}</td><td>${p.done}/${p.total}<div class="bar"><span style="width:${p.total ? Math.round(p.done / p.total * 100) : 0}%"></span></div></td></tr>`).join('') +
-    '</tbody></table>';
+    '</tbody></table></div></div>';
+}
+
+function frontmatterTable(meta) {
+  if (!meta.length) return '';
+  return '<table class="fm"><tbody>' +
+    meta.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${inline(v)}</td></tr>`).join('') + '</tbody></table>';
 }
 
 function show() {
@@ -392,11 +483,16 @@ function show() {
   } else {
     document.title = d.title + ' · 한글 번역';
     const ph = DATA.phases.find(p => p.phase === d.phase);
-    view.innerHTML = `<div class="meta"><div class="proj">${esc(d.projectName)} · ${d.phase}단계 ${esc(ph.title)} · <code>${esc(d.path)}</code></div><h1>${esc(d.title)}</h1>` +
-      (d.description ? `<p>${inline(d.description)}</p>` : '') +
-      `<div class="links"><a href="${esc(d.original)}" target="_blank" rel="noopener">영어 원문 (GitHub)</a><a href="${esc(d.md)}">번역 Markdown 파일</a><a href="index.html#translation">가이드의 번역 진행표</a></div></div>` +
+    const parts = dirsOf(d);
+    const name = d.path.split('/').pop();
+    view.innerHTML = crumbs(parts, name) +
+      `<button class="copy" type="button" data-copy="${esc(d.id)}" title="경로 복사" aria-label="경로 복사">${ICON_COPY}</button></nav>` +
       (d.easy ? `<details class="easy" open><summary>쉽게 풀어 보기 <small>학습용 설명 · <a href="${esc(d.easyMd)}">Markdown</a></small></summary><div class="doc">${render(d.easy)}</div></details>` : '') +
-      `<div class="doc main-doc">${(headingNo = 0, render(d.body))}</div>`;
+      '<div class="file"><div class="file-head">' +
+      `<div class="tabs"><span class="tab on" aria-current="true">번역</span><a class="tab" href="${esc(d.original)}" target="_blank" rel="noopener">영어 원문</a><a class="tab" href="${esc(d.md)}">Markdown</a></div>` +
+      `<span class="file-info">${d.lines} lines · ${fileSize(d.size)}</span>` +
+      `<span class="phase-tag">${esc(d.projectName)} · ${d.phase}단계 ${esc(ph.title)}</span></div>` +
+      `<div class="file-body doc main-doc">${frontmatterTable(d.meta)}${(headingNo = 0, render(d.body))}</div></div>`;
     // 쉬운 설명의 제목은 원문 목차 앵커와 짝이 아니므로 앵커 표시를 지웁니다.
     view.querySelectorAll('.easy [data-kslug]').forEach(h => { h.removeAttribute('data-slug'); h.removeAttribute('data-kslug'); });
     // 제목 수가 원문과 다르면 순서로 맞춘 앵커를 믿을 수 없으므로 지웁니다.
@@ -407,6 +503,11 @@ function show() {
   if (a) a.scrollIntoView({ block: 'nearest' });
   window.scrollTo(0, 0);
 }
+document.getElementById('view').addEventListener('click', e => {
+  const b = e.target.closest('button[data-copy]');
+  if (!b || !navigator.clipboard) return;
+  navigator.clipboard.writeText(b.dataset.copy).then(() => { b.title = '복사했습니다'; });
+});
 // 문서 안 목차 링크: 원문 앵커와 같은 순서의 번역 제목으로 이동합니다.
 document.getElementById('view').addEventListener('click', e => {
   const a = e.target.closest('a[data-anchor]');

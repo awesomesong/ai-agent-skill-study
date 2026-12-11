@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """번역 진행 상황을 index.html에 반영합니다. 여러 번 실행해도 결과가 같습니다.
 
-- '한글 번역 진행' 구역(#translation)에 단계별 진행표를 다시 씁니다.
+- 예전에 넣던 '한글 번역 진행' 구역(#translation)과 메뉴 링크를 지웁니다.
 - '스킬별 한글 요약' 표의 스킬 이름이 ko.html의 번역본을 열게 합니다.
 - 'Markdown 문서 439개' 목록에서 번역된 파일 옆에 '번역' 링크를 붙입니다.
 """
-import html as H
 import os
 import re
 import sys
@@ -24,40 +23,10 @@ def project_of(url):
     return None, None
 
 
-def progress_section(plan):
-    phases = plan["phases"]
-    total = sum(p["total"] for p in phases)
-    done = sum(p["done"] for p in phases)
-    rows = []
-    for p in phases:
-        pct = round(p["done"] / p["total"] * 100) if p["total"] else 0
-        state = "완료" if p["done"] == p["total"] else ("진행 중" if p["done"] else "대기")
-        rows.append(
-            f'<tr>\n<td style="white-space:nowrap"><strong>{p["phase"]}단계</strong></td>\n'
-            f'<td><strong>{H.escape(p["title"])}</strong><br>{H.escape(p["description"])}</td>\n'
-            f'<td style="text-align:right;white-space:nowrap">{p["total"]}개<br><small>{p["chars"] / 10000:.1f}만 자</small></td>\n'
-            f'<td><span class="ko-state ko-{["wait", "doing", "done"][(p["done"] > 0) + (p["done"] == p["total"])]}">{state}</span> '
-            f'{p["done"]}/{p["total"]}<span class="ko-bar"><span style="width:{pct}%"></span></span></td>\n</tr>'
-        )
-    return (
-        f'{START}\n      <section class="section" id="translation"><h2>한글 번역 진행</h2>\n'
-        f'<p>Markdown {total}개를 학습에 중요한 순서대로 8단계로 나눠 한글로 번역합니다. 지금까지 <strong>{done}개</strong>를 번역했습니다. '
-        f'번역본은 <a href="ko.html">한글 번역 보기</a>에서 단계·프로젝트별 목록과 검색으로 읽을 수 있고, 아래 '
-        f'<a href="#markdown-index">Markdown 문서 목록</a>에서도 번역된 파일 옆의 <strong>번역</strong> 링크로 열 수 있습니다.</p>\n'
-        '<div class="table-wrap"><table>\n<thead>\n<tr>\n<th>단계</th>\n<th>대상</th>\n<th style="text-align:right">문서</th>\n<th>진행</th>\n</tr>\n</thead>\n<tbody>\n'
-        + "\n".join(rows)
-        + f'\n</tbody>\n</table></div>\n<p>단계별 파일 목록과 진행 상태는 <a href="translation-plan.json"><code>translation-plan.json</code></a>에 있습니다.</p>\n      </section>\n{END}\n'
-    )
-
-
 CSS = (
-    "    .ko-link, .orig-link { font-size: .75rem; margin-left: .35rem; white-space: nowrap; }\n"
+    "    .ko-link, .orig-link { font-size: .8rem; margin-left: .4rem; white-space: nowrap; }\n"
     "    .orig-link { color: var(--muted); }\n"
-    "    .ko-link { font-weight: 700; }\n"
-    "    .ko-state { display: inline-block; font-size: .75rem; font-weight: 700; padding: 0 .45rem; border-radius: 1rem; margin-right: .3rem; }\n"
-    "    .ko-done { background: #d5ecdf; color: #0f5340; } .ko-doing { background: #fbe7d3; color: #7a3b0f; } .ko-wait { background: #eceeec; color: #52625a; }\n"
-    "    .ko-bar { display: block; height: .4rem; background: #dfe7e1; border-radius: 1rem; overflow: hidden; margin-top: .3rem; min-width: 6rem; }\n"
-    "    .ko-bar > span { display: block; height: 100%; background: var(--accent); }\n"
+    "    .ko-link { font-weight: 600; }\n"
 )
 
 
@@ -72,11 +41,8 @@ def main():
     html = re.sub(r"    \.orig-link \{[^\n]*\}\n", "", html)
     html = html.replace("    .disclosure > .table-wrap {", "    /* ko:start */\n" + CSS + "    /* ko:end */\n    .disclosure > .table-wrap {", 1)
 
-    # 2. 진행표 구역
+    # 2. 진행표 구역은 쓰지 않습니다. 예전 결과가 남아 있으면 지웁니다.
     html = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n", "", html, flags=re.S)
-    anchor = '      <section class="section" id="markdown-index">'
-    assert html.count(anchor) == 1
-    html = html.replace(anchor, progress_section(plan) + anchor)
 
     # 3. 스킬 표: GitHub 원문 형태, 예전 skills-ko.html 형태 모두 처리
     def skill_row(m):
@@ -106,10 +72,8 @@ def main():
     # 5. 안내 문구와 메뉴
     html = html.replace('<a href="skills-ko.html">SKILL.md 한글 번역</a>이 열리고',
                         '<a href="ko.html">한글 번역</a>이 열리고')
-    html = html.replace('          <a href="skills-ko.html">SKILL.md 한글 번역</a>\n          <a href="#markdown-index">',
-                        '          <a href="#translation">한글 번역 진행</a>\n          <a href="#markdown-index">')
-    html = html.replace('          <a href="#skills">스킬 104개</a>\n          <a href="#markdown-index">',
-                        '          <a href="#skills">스킬 104개</a>\n          <a href="#translation">한글 번역 진행</a>\n          <a href="#markdown-index">')
+    html = html.replace('          <a href="skills-ko.html">SKILL.md 한글 번역</a>\n', '')
+    html = html.replace('          <a href="#translation">한글 번역 진행</a>\n', '')
     html = html.replace('<a href="skills-ko.html">SKILL.md 한글 번역</a>', '<a href="ko.html">한글 번역 보기</a>')
     assert "skills-ko.html" not in html, "예전 링크가 남아 있습니다"
 

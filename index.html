@@ -4,108 +4,124 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>에이전트 스킬 문서 가이드</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <style>
     :root {
       color-scheme: light;
-      --paper: #f8f7f3;
-      --surface: #fff;
-      --ink: #1c2c27;
-      --muted: #52625a;
-      --line: #d9e0d9;
-      --accent: #12644f;
-      --focus: #9c4916;
-      --code: #f0f4f0;
-      font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-      line-height: 1.7;
+      --bg: #fff;
+      --subtle: #f9fafb;
+      --fill: #f2f4f6;
+      --ink: #191f28;
+      --text: #333d4b;
+      --muted: #6b7684;
+      --line: #e5e8eb;
+      --accent: #1b64da;
+      --accent-soft: #e8f3ff;
+      --focus: #1b64da;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
       scroll-padding-top: 1.5rem;
+      -webkit-font-smoothing: antialiased;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); }
+    body { margin: 0; background: var(--bg); color: var(--text); word-break: keep-all; overflow-wrap: break-word; }
     [hidden] { display: none !important; }
-    a { color: var(--accent); text-underline-offset: .2em; }
-    a:hover { color: #0c4737; }
-    :where(a, button, select, input, summary):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-    .skip-link { position: absolute; inset: .5rem auto auto .5rem; z-index: 3; padding: .5rem 1rem; background: var(--surface); transform: translateY(-180%); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    :where(a, button, select, input, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: .25rem; }
+    .skip-link { position: absolute; inset: .5rem auto auto .5rem; z-index: 3; padding: .5rem 1rem; background: var(--bg); transform: translateY(-180%); }
     .skip-link:focus { transform: none; }
-    .layout { max-width: 87rem; margin: 0 auto; padding: 3rem clamp(1rem, 4vw, 4rem) 5rem; }
-    .intro-layout { display: grid; grid-template-columns: fit-content(13rem) minmax(0, 1fr); align-items: start; gap: clamp(1rem, 2.5vw, 2rem); margin-bottom: 1.5rem; }
-    .rail nav { border-left: 1px solid var(--line); padding-left: .6rem; }
-    .rail a { display: block; padding: .23rem 0; color: var(--muted); text-decoration: none; font-size: .92rem; }
-    .rail a:hover { color: var(--accent); text-decoration: underline; }
-    .rail-title { color: var(--ink) !important; font-weight: 750; margin-bottom: .45rem; }
-    .rail .source-links { margin: .45rem 0 0 .6rem; }
-    .source-links summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
-    .rail .source-links a { padding: .15rem 0; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .76rem; overflow-wrap: anywhere; }
-    main { min-width: 0; }
-    h1, h2, h3, h4 { line-height: 1.27; text-wrap: balance; }
-    h1 { font-size: clamp(2rem, 4.5vw, 4rem); letter-spacing: -.055em; margin: 0; }
-    h2 { font-size: clamp(1.65rem, 3vw, 2.3rem); margin: 0 0 1.15rem; letter-spacing: -.04em; }
-    h3 { margin: 1.8rem 0 .65rem; font-size: 1.28rem; letter-spacing: -.025em; }
-    h4 { font-size: 1rem; }
+
+    /* 왼쪽 목차가 본문 끝까지 따라오는 문서형 2단 배치 */
+    .layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); column-gap: clamp(2rem, 5vw, 4.5rem); max-width: 80rem; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem) 6rem; }
+    .intro-layout { display: contents; }
+    .rail { grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding: 3.5rem 0 2rem; }
+    .rail-title { display: block; padding: 0 .65rem; color: var(--ink) !important; font-weight: 700; font-size: .95rem; margin-bottom: .9rem; }
+    .rail nav { display: grid; gap: .1rem; }
+    .rail nav a { display: block; padding: .35rem .65rem; border-radius: .5rem; color: var(--muted); font-size: .9rem; }
+    .rail nav a:hover { background: var(--fill); color: var(--ink); text-decoration: none; }
+    .rail .source-links { margin: 1.5rem 0 0; padding: 1rem .65rem 0; border-top: 1px solid var(--line); }
+    .source-links summary { cursor: pointer; color: var(--muted); font-size: .8rem; }
+    .rail .source-links a { display: block; padding: .2rem 0; font-family: var(--mono); font-size: .75rem; color: var(--muted); overflow-wrap: anywhere; }
+    .hero, main { grid-column: 2; min-width: 0; max-width: 52rem; }
+
+    h1, h2, h3, h4 { color: var(--ink); line-height: 1.35; letter-spacing: -.02em; text-wrap: balance; }
+    h1 { font-size: clamp(1.9rem, 3.5vw, 2.5rem); font-weight: 700; margin: 0; }
+    h2 { font-size: 1.6rem; font-weight: 700; margin: 0 0 1rem; }
+    h3 { font-size: 1.2rem; font-weight: 650; margin: 2.25rem 0 .75rem; }
+    h4 { font-size: 1rem; font-weight: 650; }
     p { margin: .75rem 0 1rem; }
-    ol { padding-left: 1.6rem; }
-    li + li { margin-top: .5rem; }
-    .hero { padding: clamp(1.3rem, 4vw, 3.2rem); border: 1px solid #bcd9ca; border-radius: 1.25rem; background: #e6f2e9; }
-    .hero > p { color: #385248; max-width: 45rem; margin: 1rem 0 1.35rem; }
-    .hero-links { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1.1rem; }
-    .hero-links a { font-size: .9rem; font-weight: 700; }
-    .hero-links .primary { border-radius: .5rem; background: #205e4b; color: #fff; padding: .55rem .85rem; text-decoration: none; }
-    .hero-links .primary:hover { background: #164436; }
-    .repo-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; list-style: none; margin: 1.5rem 0 0; padding: 0; }
+    strong { color: var(--ink); font-weight: 650; }
+    ol, ul { padding-left: 1.4rem; }
+    li + li { margin-top: .4rem; }
+
+    .hero { padding: 3.5rem 0 0; margin-bottom: 3.5rem; }
+    .hero > p { font-size: 1.1rem; color: var(--muted); max-width: 40rem; margin: 1rem 0 1.5rem; }
+    .hero-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    .hero-links a { font-size: .95rem; font-weight: 600; }
+    .hero-links .primary { border-radius: .5rem; background: var(--accent); color: #fff; padding: .6rem 1rem; }
+    .hero-links .primary:hover { background: #1957c2; text-decoration: none; }
+    /* 저장소 세 개: 카드 대신 숫자 중심의 한 줄 요약 */
+    .repo-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 2.5rem 0 0; padding: 0; border-block: 1px solid var(--line); }
     .repo-list li { margin: 0; }
-    .repo-list a { display: grid; gap: .17rem; height: 100%; padding: .72rem .8rem; border: 1px solid #bfd9ca; border-radius: .65rem; background: #f8fcf8; text-decoration: none; }
-    .repo-list a:hover { border-color: var(--accent); }
-    .repo-list strong { color: var(--ink); }
-    .repo-list span { font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
-    .section { margin: 0 0 3.4rem; }
+    .repo-list li + li { border-left: 1px solid var(--line); }
+    .repo-list a { display: grid; gap: .15rem; height: 100%; padding: 1.1rem 1.25rem; }
+    .repo-list li:first-child a { padding-left: 0; }
+    .repo-list a:hover { text-decoration: none; }
+    .repo-list a:hover strong { color: var(--accent); }
+    .repo-list strong { font-size: 1rem; }
+    .repo-list span { font-size: .85rem; color: var(--muted); }
+
+    .section { margin: 0 0 4.5rem; }
     .section > :last-child { margin-bottom: 0; }
-    .section + .section { padding-top: 2rem; border-top: 1px solid var(--line); }
-    .table-wrap { margin: .9rem 0 1.1rem; border: 1px solid var(--line); border-radius: .68rem; overflow: auto; background: var(--surface); }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: .88rem; }
-    th, td { padding: .6rem .75rem; vertical-align: top; overflow-wrap: anywhere; }
-    th { color: #284439; background: #edf3ed; font-weight: 750; }
-    td { border-top: 1px solid #e4e9e4; }
-    tbody tr:hover { background: #f5faf6; }
-    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
-    :not(pre) > code { padding: .1em .25em; border-radius: .22rem; background: var(--code); }
-    pre { max-width: 100%; overflow: auto; padding: .9rem 1rem; border-radius: .65rem; border: 1px solid var(--line); background: var(--surface); line-height: 1.65; }
-    .folder-tree a { text-decoration: none; }
+    .table-wrap { margin: 1rem 0 1.5rem; border: 1px solid var(--line); border-radius: .75rem; overflow: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: .9rem; line-height: 1.6; }
+    th, td { padding: .7rem .9rem; vertical-align: top; overflow-wrap: anywhere; }
+    th { color: var(--muted); background: var(--subtle); font-weight: 600; font-size: .82rem; border-bottom: 1px solid var(--line); }
+    td { border-top: 1px solid var(--line); }
+    tbody tr:first-child td { border-top: 0; }
+    code { font-family: var(--mono); font-size: .86em; overflow-wrap: anywhere; }
+    :not(pre) > code { padding: .15em .4em; border-radius: .375rem; background: var(--fill); color: var(--ink); }
+    pre { max-width: 100%; overflow: auto; padding: 1rem 1.25rem; border-radius: .75rem; background: var(--subtle); border: 1px solid var(--line); line-height: 1.6; font-size: .88rem; }
     .folder-tree a:hover { text-decoration: underline; }
-    .disclosure { border: 1px solid var(--line); border-radius: .68rem; background: var(--surface); margin: .65rem 0; }
-    .disclosure > summary { padding: .62rem .8rem; color: #274b3d; font-weight: 680; cursor: pointer; line-height: 1.5; overflow-wrap: anywhere; }
-    .disclosure[open] > summary { background: #edf3ed; border-radius: .68rem .68rem 0 0; }
+    .disclosure { border: 1px solid var(--line); border-radius: .75rem; margin: .5rem 0; }
+    .disclosure > summary { padding: .75rem 1rem; color: var(--ink); font-weight: 600; cursor: pointer; line-height: 1.5; overflow-wrap: anywhere; }
+    .disclosure > summary:hover { background: var(--subtle); border-radius: .75rem; }
+    .disclosure[open] > summary { border-bottom: 1px solid var(--line); border-radius: .75rem .75rem 0 0; }
     /* ko:start */
-    .ko-link, .orig-link { font-size: .75rem; margin-left: .35rem; white-space: nowrap; }
+    .ko-link, .orig-link { font-size: .8rem; margin-left: .4rem; white-space: nowrap; }
     .orig-link { color: var(--muted); }
-    .ko-link { font-weight: 700; }
-    .ko-state { display: inline-block; font-size: .75rem; font-weight: 700; padding: 0 .45rem; border-radius: 1rem; margin-right: .3rem; }
-    .ko-done { background: #d5ecdf; color: #0f5340; } .ko-doing { background: #fbe7d3; color: #7a3b0f; } .ko-wait { background: #eceeec; color: #52625a; }
-    .ko-bar { display: block; height: .4rem; background: #dfe7e1; border-radius: 1rem; overflow: hidden; margin-top: .3rem; min-width: 6rem; }
-    .ko-bar > span { display: block; height: 100%; background: var(--accent); }
+    .ko-link { font-weight: 600; }
     /* ko:end */
-    .disclosure > .table-wrap { border: 0; margin: 0; border-radius: 0 0 .68rem .68rem; }
-    .disclosure > .folder-tree { border: 0; margin: 0; border-radius: 0 0 .68rem .68rem; }
-    .search-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, auto); align-items: end; gap: .75rem; padding: .9rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--surface); }
-    .search-controls label { display: grid; gap: .28rem; font-weight: 700; font-size: .88rem; }
-    .search-controls input, .search-controls select { width: 100%; min-height: 2.65rem; border: 1px solid #a3b5ad; border-radius: .4rem; padding: .4rem .55rem; font: inherit; font-weight: 450; background: var(--surface); color: var(--ink); }
-    .result-status { color: var(--muted); font-size: .9rem; }
-    .index-project { margin-top: 1.75rem; }
+    .disclosure > .table-wrap { border: 0; margin: 0; border-radius: 0 0 .75rem .75rem; }
+    .disclosure > .folder-tree { border: 0; margin: 0; border-radius: 0 0 .75rem .75rem; }
+    .search-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, auto); align-items: end; gap: .75rem; margin: 1.25rem 0 .5rem; }
+    .search-controls label { display: grid; gap: .35rem; font-weight: 600; font-size: .85rem; color: var(--muted); }
+    .search-controls input, .search-controls select { width: 100%; min-height: 2.75rem; border: 1px solid var(--line); border-radius: .5rem; padding: .45rem .75rem; font: inherit; font-size: .95rem; background: var(--fill); color: var(--ink); }
+    .search-controls input:focus, .search-controls select:focus { background: var(--bg); border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+    .result-status { color: var(--muted); font-size: .85rem; }
+    .index-project { margin-top: 2rem; }
     .index-project h3 { margin-top: 0; }
     .index-project td:first-child { width: 35%; }
     .index-project td:nth-child(2) { width: 35%; }
-    #skills td:first-child { width: 36%; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    #skills td:first-child { width: 36%; font-family: var(--mono); font-size: .84rem; }
     .to-top { font-size: .9rem; }
-    @media (max-width: 52rem) {
-      .layout { padding-top: 1.3rem; }
+    @media (max-width: 56rem) {
+      .layout { display: block; }
       .intro-layout { display: block; }
-      .rail { margin-bottom: .75rem; }
+      .rail { position: static; max-height: none; padding: 1.25rem 0 0; }
       .rail .rail-title { display: none; }
-      .rail nav { border: 0; display: flex; flex-wrap: wrap; gap: .1rem .75rem; padding: 0; }
-      .rail .source-links { margin: .3rem 0 0; }
+      .rail nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+      .rail nav a { background: var(--fill); padding: .3rem .7rem; font-size: .85rem; }
+      .rail .source-links { margin-top: .75rem; padding-top: 0; border: 0; }
+      .hero { padding-top: 2rem; }
     }
     @media (max-width: 34rem) {
       .repo-list { grid-template-columns: 1fr; }
-      .repo-list a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .3rem; }
+      .repo-list li + li { border-left: 0; border-top: 1px solid var(--line); }
+      .repo-list a { display: flex; justify-content: space-between; align-items: baseline; padding: .75rem 0; }
       .search-controls { grid-template-columns: 1fr; }
       .index-project table { min-width: 28rem; }
     }
@@ -120,7 +136,7 @@
         <nav aria-label="문서 목차">
           <a href="#study">프로젝트 비교</a>
           <a href="#skills">스킬 104개</a>
-          <a href="#translation">한글 번역 진행</a>
+          <a href="ko.html">한글 번역 보기</a>
           <a href="#markdown-index">Markdown 439개</a>
           <a href="#folder-structure">전체 폴더 구조</a>
           <a href="#roadmap">학습 가이드</a>
@@ -808,72 +824,6 @@
 </div>
 </details>
 </section>
-<!-- translation:start -->
-      <section class="section" id="translation"><h2>한글 번역 진행</h2>
-<p>Markdown 439개를 학습에 중요한 순서대로 8단계로 나눠 한글로 번역합니다. 지금까지 <strong>439개</strong>를 번역했습니다. 번역본은 <a href="ko.html">한글 번역 보기</a>에서 단계·프로젝트별 목록과 검색으로 읽을 수 있고, 아래 <a href="#markdown-index">Markdown 문서 목록</a>에서도 번역된 파일 옆의 <strong>번역</strong> 링크로 열 수 있습니다.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>단계</th>
-<th>대상</th>
-<th style="text-align:right">문서</th>
-<th>진행</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="white-space:nowrap"><strong>0단계</strong></td>
-<td><strong>스킬 본문</strong><br>세 프로젝트의 SKILL.md. 스킬이 언제 쓰이고 어떤 절차를 따르는지 담은 핵심 문서입니다.</td>
-<td style="text-align:right;white-space:nowrap">104개<br><small>72.6만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 104/104<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>1단계</strong></td>
-<td><strong>프로젝트 개요와 사용 가이드</strong><br>README, 에이전트 지침(AGENTS·CLAUDE·GEMINI), docs/ 아래의 설치·사용·구조 안내입니다.</td>
-<td style="text-align:right;white-space:nowrap">42개<br><small>39.6만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 42/42<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>2단계</strong></td>
-<td><strong>명령·에이전트·자동화</strong><br>/plan 같은 슬래시 명령, 역할별 에이전트 정의, 훅 설명, pstack의 benny 자동화입니다.</td>
-<td style="text-align:right;white-space:nowrap">29개<br><small>10.5만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 29/29<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>3단계</strong></td>
-<td><strong>스킬 보조 문서</strong><br>SKILL.md가 필요할 때 읽으라고 연결하는 참고 자료·프롬프트·작업별 절차(playbook)입니다.</td>
-<td style="text-align:right;white-space:nowrap">114개<br><small>59.9만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 114/114<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>4단계</strong></td>
-<td><strong>statechart 스킬 자료</strong><br>pstack statechart 스킬의 상태 차트 전용 참고 문서입니다.</td>
-<td style="text-align:right;white-space:nowrap">44개<br><small>3.4만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 44/44<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>5단계</strong></td>
-<td><strong>설계·계획 기록</strong><br>Superpowers가 기능을 바꿀 때 남긴 설계 명세와 구현 계획입니다.</td>
-<td style="text-align:right;white-space:nowrap">27개<br><small>33.6만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 27/27<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>6단계</strong></td>
-<td><strong>평가·테스트 자료</strong><br>스킬 평가(evals)용 모의 상황, 테스트 시나리오, 이슈 템플릿입니다.</td>
-<td style="text-align:right;white-space:nowrap">78개<br><small>9.5만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 78/78<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-<tr>
-<td style="white-space:nowrap"><strong>7단계</strong></td>
-<td><strong>변경 기록</strong><br>Superpowers의 버전별 변경 사항(RELEASE-NOTES)입니다.</td>
-<td style="text-align:right;white-space:nowrap">1개<br><small>12.0만 자</small></td>
-<td><span class="ko-state ko-done">완료</span> 1/1<span class="ko-bar"><span style="width:100%"></span></span></td>
-</tr>
-</tbody>
-</table></div>
-<p>단계별 파일 목록과 진행 상태는 <a href="translation-plan.json"><code>translation-plan.json</code></a>에 있습니다.</p>
-      </section>
-<!-- translation:end -->
       <section class="section" id="markdown-index">
         <h2>Markdown 문서 439개</h2>
         <p>파일 경로, 한글 용도, 원문 제목으로 찾을 수 있습니다. 파일 이름은 조사한 커밋의 GitHub 원문으로 연결됩니다.</p>

@@ -1,6 +1,6 @@
 # 한글 번역 작업 방법
 
-세 프로젝트의 Markdown 439개를 단계별로 번역한다. 진행 상황은 [index.html의 한글 번역 진행](index.html#translation)과 [translation-plan.json](translation-plan.json)에서 본다. 번역본은 [ko.html](ko.html)에서 읽는다.
+세 프로젝트의 Markdown 439개를 단계별로 번역한다. 진행 상황은 [translation-plan.json](translation-plan.json)에서 본다. 번역본은 [ko.html](ko.html)에서 읽는다.
 
 ## 폴더
 
@@ -11,7 +11,7 @@
 | `.sources/batches/` | 단계별 번역 묶음 목록 (`원문 경로<TAB>번역 경로`) |
 | `scripts/translation_plan.py` | 단계 분류, 진행 상황 계산, 묶음 만들기 |
 | `scripts/build_ko.py` | 번역본을 모아 `ko.html` 생성 |
-| `scripts/update_index.py` | `index.html`에 진행표·번역 링크 반영 |
+| `scripts/update_index.py` | `index.html`에 번역 링크 반영 |
 
 ## 단계
 
